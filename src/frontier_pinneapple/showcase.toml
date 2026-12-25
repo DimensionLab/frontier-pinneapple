@@ -1,0 +1,60 @@
+# SPDX-License-Identifier: Apache-2.0
+# The examples that are shown first, with their card text. Chosen by rule before they were
+# trained: 2D or 3D, driven by their own conditions or by the source of a case, and with a
+# reference solution. What a run measured is added behind the text.
+
+[solve-burgers-1d]
+title = "A wave that steepens into a shock"
+text = "A smooth wave on a line steepens into a sharp front (Burgers' equation), shown as a 2D map of space and time. The network learns it from the equation alone and is compared with the exact solution."
+
+[solve-black-scholes-1d]
+title = "The price of an option"
+text = "The value of an option over share price and time to maturity (Black-Scholes). A 2D map learned from the equation alone and compared with the exact price, because PINNeAPPle's own reference solver does not know this equation (reported as issue 3762)."
+
+[solve-em-cylinder-scattering]
+title = "A wave scattered by a cylinder"
+text = "An electromagnetic wave meets a dielectric cylinder and bends around it. The 2D field, real and imaginary part, is compared with the exact solution."
+
+[solve-em-tm-cavity]
+title = "A standing wave in a metal box"
+text = "Electric and magnetic fields oscillate in a square cavity (Maxwell's equations). A 2D field over time, compared with the exact solution."
+
+[solve-em-tm-cavity-integral]
+title = "The standing wave from Maxwell's integral laws"
+text = "The same square cavity, trained on the integral form of Maxwell's equations instead of the differential one. A 2D field over time, compared with the exact solution."
+
+[solve-em-two-dielectric-capacitor]
+title = "A capacitor with two layers, from Gauss's law"
+text = "The potential between two plates with two different insulators, trained on the integral law so that the jump between the layers is met. A 2D field compared with the exact solution."
+
+[solve-em-two-dielectric-capacitor-differential]
+title = "A capacitor with two layers, from the differential equation"
+text = "The same two insulators, trained on the differential equation. It cannot see the jump between the layers, and PINNeAPPle keeps it to show that: the 2D field is expected to miss the exact solution."
+
+[solve-em-wire-az]
+title = "The magnetic field of a wire"
+text = "The magnetic potential in and around a round wire that carries a current. A steady 2D field compared with the exact solution."
+
+[case-poisson-2d-two-modes]
+title = "Poisson's equation with a source"
+text = "The standard test of a physics-informed network: a source with two wave patterns on a square plate, zero at its edge. A 2D field compared with the exact solution."
+
+[case-helmholtz-3d-two-modes]
+title = "Sound in a closed box"
+text = "The pressure of a driven sound field in a closed box, with two overlapping patterns. A 3D field compared with the exact solution."
+
+[case-heat-3d-moving-source]
+title = "A cube heated from inside"
+text = "A cold cube is warmed by a heat source that moves along one axis while its faces stay cold. A 3D temperature over time, compared with the exact solution."
+
+[case-elasticity-3d-body-force]
+title = "A clamped block under a body force"
+text = "A solid block held on all its faces is deformed by a force in its volume. Three displacement components in 3D, compared with the exact solution."
+
+[case-dark-matter-halo]
+title = "The gravity of a dark-matter halo"
+text = "The gravitational potential around a galaxy's dark-matter halo, from the density of the halo (Navarro-Frenk-White). A 3D field compared with the exact solution."
+
+[case-ocean-gyre]
+title = "A wind-driven ocean basin"
+text = "The circulation wind drives in a rectangular ocean, with its narrow current along the western coast (Stommel's gyre). A steady 2D flow compared with the exact solution."

@@ -1,0 +1,55 @@
+[project]
+name = "frontier-pinneapple"
+version = "0.1.0"
+license = "Apache-2.0"
+description = "PINNeAPPle in Frontier: its problem presets, model registry and every example of its repository as runs with live metrics, reference checks, export and 2D/3D fields"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+# The Frontier SDK (`frontier.frameworks`) comes with the Frontier runtime this extension is
+# installed into; it is not declared here because the name `frontier` on PyPI belongs to an
+# unrelated project. `python -m frontier_plugins` checks the API range before loading.
+#
+# PINNeAPPle and PyTorch are not dependencies of the wheel either: Frontier installs an
+# extension on every machine of a server, and only a PINNeAPPle run needs them. A run gets
+# them from `[environment]` in framework.toml (`environment: {provision: true}` in its
+# config, or `python -m frontier.frameworks provision pinneapple`), or install the extra
+# below.
+dependencies = [
+  "frontier-plugins>=1,<2",
+  "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+# What a run needs, the same list as `[environment]` in framework.toml. PINNeAPPle
+# (Apache-2.0) brings PyTorch; the example catalogue is built from its repository at the
+# version's tag, and a run fetches the tag of the version installed.
+# licences: onnx Apache-2.0, onnxruntime MIT, imageio-ffmpeg BSD-2-Clause (bundles ffmpeg)
+pinneapple = [
+  "pinneapple>=1.2.0,<1.3",
+  "onnx>=1.16",
+  "onnxruntime>=1.18",
+  "imageio-ffmpeg>=0.5",
+]
+
+[project.urls]
+Source = "https://github.com/DimensionLab/frontier-pinneapple"
+Framework = "https://github.com/PINNeAPPle-Labs/PINNeAPPle"
+
+[project.entry-points."frontier.plugins"]
+frontier-pinneapple = "frontier_pinneapple"
+
+[project.entry-points."frontier.frameworks"]
+pinneapple = "frontier_pinneapple"
+
+[build-system]
+requires = ["uv_build>=0.8.9,<0.9.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "UP", "B", "SIM", "I"]
+
+[tool.pytest.ini_options]
+markers = ["framework: needs PINNeAPPle and PyTorch installed"]

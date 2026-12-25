@@ -1,0 +1,119 @@
+[examples.suite]
+title = "Every example script in one run"
+summary = "Runs all of PINNeAPPle's example scripts, or the ones you select, several at a time. It reports which finish, how long they take, whether they train on the GPU, and whether they repeat the numbers of their repository."
+problem = "The health report of PINNeAPPle's example catalogue on this machine"
+tags = ["suite", "script"]
+source = "@REPOSITORY@/tree/@TAG@/examples"
+stages = ["prepare", "train", "evaluate"]
+[examples.suite.params]
+mode = "suite"
+include = ["*"]
+exclude = []
+timeout_s = 600
+workers = 0
+[examples.suite.smoke]
+include = ["examples/getting_started/01_*.py", "examples/first_example/*.py"]
+workers = 1
+timeout_s = 600
+[examples.suite.dataset]
+name = "PINNeAPPle repository @VERSION@: every example script and the files they read"
+source = "@ARCHIVE@"
+licence = "Apache-2.0"
+size_mb = 633
+[examples.suite.hardware]
+gpus = 1
+min_gpus = 0
+[[examples.suite.plots]]
+title = "Scripts"
+keys = ["suite/done", "suite/ok", "suite/failed", "suite/timeout"]
+
+[examples.solve-burgers-1d-two-gpus]
+title = "A wave that steepens into a shock, on two GPUs"
+summary = "Trains the Burgers example with one process per GPU, so that one step sees twice as many points. A 2D map of space and time, compared with the exact solution. Checked with two processes on processors, which end with the same weights; not run on two GPUs yet."
+problem = "burgers: field u over x in [-1, 1], t in [0, 1]"
+tags = ["preset", "pinn", "2d", "time-dependent", "multi-gpu", "reference-analytic"]
+source = "@REPOSITORY@/tree/@TAG@/src/pinneapple_physics/pde_environment/presets"
+stages = ["prepare", "train", "evaluate", "export", "visualise"]
+[examples.solve-burgers-1d-two-gpus.params]
+mode = "solve"
+problem = "burgers_1d"
+architecture = "modified_mlp"
+epochs = 40000
+n_collocation = 4096
+lr = 0.001
+seed = 0
+reference = "analytic"
+[examples.solve-burgers-1d-two-gpus.smoke]
+epochs = 30
+n_collocation = 256
+grid = 9
+[examples.solve-burgers-1d-two-gpus.dataset]
+name = "collocation points sampled from the problem's domain"
+source = "generated"
+[examples.solve-burgers-1d-two-gpus.hardware]
+gpus = 2
+min_gpus = 2
+distribution = "processes"
+[[examples.solve-burgers-1d-two-gpus.plots]]
+title = "Loss"
+keys = ["train/loss", "train/loss_pde"]
+log_y = true
+[examples.solve-burgers-1d-two-gpus.view]
+kind = "grid"
+dims = 2
+fields = ["u"]
+
+[examples.presets]
+title = "Every problem preset in one run"
+summary = "Trains a physics-informed network for each problem preset, or the ones you select, and compares it with a reference solution where there is one. Every field and its film are in the same run."
+problem = "PINNeAPPle's problem presets: heat, waves, Burgers, Navier-Stokes, elasticity, electromagnetics, orbits and more"
+tags = ["gallery", "preset", "pinn"]
+source = "@REPOSITORY@/tree/@TAG@/src/pinneapple_physics/pde_environment/presets"
+stages = ["prepare", "train", "evaluate", "visualise"]
+[examples.presets.params]
+mode = "gallery"
+include = ["*"]
+exclude = ["car_suspension_fatigue", "cpu_heatsink_thermal", "datacenter_airflow_2d", "datacenter_cfd_3d", "datacenter_server_thermal", "fan_cooler_cfd", "industrial_furnace_thermal", "pcb_thermal"]
+architecture = "modified_mlp"
+epochs = 40000
+n_collocation = 2048
+reference = "auto"
+export = ["native", "onnx"]
+[examples.presets.smoke]
+include = ["burgers_1d", "laplace_2d"]
+epochs = 20
+n_collocation = 128
+grid = 9
+[examples.presets.dataset]
+name = "collocation points sampled from each problem's domain"
+source = "generated"
+[examples.presets.hardware]
+gpus = 1
+min_gpus = 0
+[[examples.presets.plots]]
+title = "Presets"
+keys = ["gallery/done", "gallery/ok", "gallery/failed"]
+
+[examples.datasets]
+title = "PINNeAPPle's dataset collection"
+summary = "Loads PINNeAPPle's datasets from physics, geometry and time series, and stores each with its licence and source. Some are generated, others are downloaded."
+problem = "Data preparation: 66 registered datasets, from Burgers and heat fields to NOAA, NASA and NREL records"
+tags = ["datasets", "data-preparation"]
+source = "@REPOSITORY@/tree/@TAG@/src/pinneapple_data/datasets"
+stages = ["prepare", "evaluate", "visualise"]
+[examples.datasets.params]
+mode = "datasets"
+include = ["*"]
+exclude = []
+max_dataset_mb = 256
+[examples.datasets.smoke]
+include = ["burgers_1d", "heat_2d", "lorenz63"]
+[examples.datasets.dataset]
+name = "generated in place or downloaded by PINNeAPPle's loaders from the source each dataset names (datasets.json lists licence and reference)"
+source = "generated"
+[examples.datasets.hardware]
+gpus = 0
+min_gpus = 0
+[[examples.datasets.plots]]
+title = "Datasets"
+keys = ["datasets/done", "datasets/ok"]

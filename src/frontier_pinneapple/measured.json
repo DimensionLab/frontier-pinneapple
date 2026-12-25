@@ -1,0 +1,2050 @@
+{
+ "architectures-00-registry-tour": {
+  "status": "ok",
+  "trained": false
+ },
+ "architectures-01-list-models": {
+  "status": "ok",
+  "trained": false
+ },
+ "architectures-02-autoencoders": {
+  "status": "ok",
+  "trained": true
+ },
+ "architectures-03-classical-ts": {
+  "status": "ok",
+  "trained": true
+ },
+ "architectures-04-pinns": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "architectures-05-continuous": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "architectures-10-operator-learning-fno-toy": {
+  "status": "ok",
+  "trained": true
+ },
+ "architectures-20-pinn-inverse-parameter-ode": {
+  "status": "ok",
+  "trained": true
+ },
+ "architectures-30-rom-pod-dmd": {
+  "status": "ok",
+  "trained": false
+ },
+ "architectures-40-graph-gnn-message-passing": {
+  "status": "ok",
+  "trained": true
+ },
+ "architectures-50-timeseries-transformer-forecast-toy": {
+  "status": "ok",
+  "trained": true
+ },
+ "architectures-60-new-architectures-demo": {
+  "status": "ok",
+  "trained": true
+ },
+ "arena-pipelines-00-list-datasets": {
+  "status": "ok",
+  "trained": false
+ },
+ "arena-pipelines-01-physics-benchmark": {
+  "minutes": 7,
+  "status": "timeout"
+ },
+ "arena-pipelines-02-timeseries-benchmark": {
+  "status": "hollow",
+  "why": "device"
+ },
+ "arena-pipelines-03-kovasznay-ns-benchmark": {
+  "status": "ok",
+  "trained": true
+ },
+ "arena-pipelines-04-arena-from-yaml": {
+  "status": "ok",
+  "trained": true
+ },
+ "arena-pipelines-05-all-problems-gallery": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "arena-pipelines-06-custom-problem": {
+  "status": "ok",
+  "trained": true
+ },
+ "arena-pipelines-07-easy-custom-problem": {
+  "status": "failed"
+ },
+ "arena-pipelines-08-3d-geometry-pipeline": {
+  "status": "failed",
+  "version": "1.2.0"
+ },
+ "arena-pipelines-09-dataset-benchmarks": {
+  "status": "failed",
+  "why": "api"
+ },
+ "autolab-aero-agent-agent-mission": {
+  "status": "ok",
+  "trained": false
+ },
+ "autolab-aero-autolab-aero": {
+  "minutes": 7,
+  "status": "timeout"
+ },
+ "autolab-digital-twin-twin-knows-when-wrong": {
+  "status": "ok",
+  "trained": false
+ },
+ "autolab-rover-rover-learns-planet": {
+  "status": "ok",
+  "trained": false,
+  "version": "1.2.0"
+ },
+ "autolab-self-optimizing-engineer": {
+  "status": "short",
+  "trained": false
+ },
+ "backends-01-one-problem-two-engines": {
+  "status": "ok",
+  "trained": true
+ },
+ "benchmark-01-equal-budget": {
+  "status": "failed"
+ },
+ "benchmark-suite-01-quickstart-native": {
+  "status": "failed"
+ },
+ "benchmark-suite-02-arena-from-yaml": {
+  "status": "ok",
+  "trained": true
+ },
+ "benchmark-suite-03-pinn-burgers-full-pipeline": {
+  "status": "ok",
+  "trained": true
+ },
+ "benchmark-suite-04-custom-task-poisson-bundle": {
+  "status": "ok",
+  "trained": true
+ },
+ "benchmark-suite-04-digital-twin-flow": {
+  "status": "ok",
+  "trained": false
+ },
+ "benchmark-suite-05-surrogate-deeponet-multifield": {
+  "status": "ok",
+  "trained": true
+ },
+ "benchmark-suite-06-end-to-end-generic-pinn-and-digital-twin": {
+  "status": "failed",
+  "why": "api"
+ },
+ "benchmark-suite-06-engineering-presets-showcase": {
+  "status": "ok",
+  "trained": true
+ },
+ "benchmark-suite-07-end-to-end-genetic-sdf-fdm-sweep": {
+  "status": "failed",
+  "why": "program"
+ },
+ "benchmark-suite-07-xtfc-1d-ode": {
+  "status": "ok",
+  "trained": true
+ },
+ "benchmark-suite-08-hyperparameter-sweep-parallel": {
+  "status": "ok",
+  "trained": true
+ },
+ "benchmark-suite-09-full-pipeline-yaml": {
+  "status": "hollow",
+  "why": "api"
+ },
+ "benchmark-suite-10-datacenter-digital-twin": {
+  "status": "ok",
+  "trained": false
+ },
+ "benchmark-suite-11-problem-design-pipeline": {
+  "status": "ok",
+  "trained": true
+ },
+ "benchmark-suite-12-physics-benchmark-suite": {
+  "minutes": 29,
+  "status": "timeout",
+  "version": "1.2.0"
+ },
+ "benchmark-suite-13-transfer-meta-benchmark": {
+  "status": "short",
+  "trained": true
+ },
+ "benchmark-suite-14-physics-simulation-surrogate-workflow": {
+  "status": "ok",
+  "trained": true
+ },
+ "benchmark-suite-15-naca0012-aerodynamic-surrogate": {
+  "status": "ok",
+  "trained": true
+ },
+ "benchmark-suite-16-common-pinn-examples": {
+  "minutes": 7,
+  "status": "timeout"
+ },
+ "benchmark-suite-17-3d-geometry-pinn": {
+  "minutes": 7,
+  "status": "timeout"
+ },
+ "biology-aorta-windkessel": {
+  "minutes": 7,
+  "status": "timeout"
+ },
+ "biology-cardiac-activation-mapping": {
+  "status": "ok",
+  "trained": true
+ },
+ "biology-identifiability-ultradian": {
+  "status": "ok",
+  "trained": false
+ },
+ "biology-pkpd-inference": {
+  "minutes": 58,
+  "status": "timeout",
+  "version": "1.2.0"
+ },
+ "black-hole-weather-convergence": {
+  "status": "ok",
+  "trained": false
+ },
+ "black-hole-weather-evaluate": {
+  "status": "ok",
+  "trained": false
+ },
+ "black-hole-weather-family": {
+  "status": "ok",
+  "trained": true
+ },
+ "black-hole-weather-simulate": {
+  "status": "ok",
+  "trained": false
+ },
+ "black-hole-weather-skill": {
+  "status": "ok",
+  "trained": false
+ },
+ "black-hole-weather-train-forecaster": {
+  "status": "ok",
+  "trained": false
+ },
+ "bricks-self-modifying-bricks": {
+  "minutes": 10,
+  "status": "timeout"
+ },
+ "capsule-aeroheating-01-multifidelity": {
+  "status": "failed",
+  "why": "program"
+ },
+ "carbench-surface-pressure-run": {
+  "status": "short",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "carcrashnet-pole-impact-run": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "case-dark-matter-halo": {
+  "expected": {
+   "eval/rel_l2": {
+    "direction": "lower",
+    "note": "one run, after 7,000 steps",
+    "tolerance": 1.0,
+    "value": 0.25
+   }
+  },
+  "hardware": {
+   "minutes": 3,
+   "reference": "1x RTX PRO 4000"
+  },
+  "params": {
+   "epochs": 20000,
+   "n_collocation": 4096
+  },
+  "verdict": "differs from the reference, relative L2 error 0.25, after 7,000 steps"
+ },
+ "case-elasticity-3d-body-force": {
+  "expected": {
+   "eval/rel_l2": {
+    "direction": "lower",
+    "note": "one run, after 19,000 steps",
+    "tolerance": 1.0,
+    "value": 0.00376
+   }
+  },
+  "hardware": {
+   "minutes": 52,
+   "reference": "1x RTX PRO 4000"
+  },
+  "params": {
+   "epochs": 40000,
+   "n_collocation": 4096
+  },
+  "verdict": "matches the reference, relative L2 error 0.0038, after 19,000 steps"
+ },
+ "case-heat-3d-moving-source": {
+  "expected": {
+   "eval/rel_l2": {
+    "direction": "lower",
+    "note": "one run, after 12,000 steps",
+    "tolerance": 1.0,
+    "value": 0.128
+   }
+  },
+  "hardware": {
+   "minutes": 6,
+   "reference": "1x RTX PRO 4000"
+  },
+  "params": {
+   "epochs": 20000,
+   "n_collocation": 4096
+  },
+  "verdict": "differs from the reference, relative L2 error 0.13, after 12,000 steps"
+ },
+ "case-helmholtz-3d-two-modes": {
+  "expected": {
+   "eval/rel_l2": {
+    "direction": "lower",
+    "note": "one run, after 15,000 steps",
+    "tolerance": 1.0,
+    "value": 0.0213
+   }
+  },
+  "hardware": {
+   "minutes": 10,
+   "reference": "1x RTX PRO 4000"
+  },
+  "params": {
+   "epochs": 20000,
+   "n_collocation": 4096
+  },
+  "verdict": "matches the reference, relative L2 error 0.021, after 15,000 steps"
+ },
+ "case-ocean-gyre": {
+  "expected": {
+   "eval/rel_l2": {
+    "direction": "lower",
+    "note": "one run, after 10,000 steps",
+    "tolerance": 1.0,
+    "value": 0.000101
+   }
+  },
+  "hardware": {
+   "minutes": 5,
+   "reference": "1x RTX PRO 4000"
+  },
+  "params": {
+   "epochs": 20000,
+   "n_collocation": 4096
+  },
+  "verdict": "matches the reference, relative L2 error 0.0001, after 10,000 steps"
+ },
+ "case-poisson-2d-two-modes": {
+  "expected": {
+   "eval/rel_l2": {
+    "direction": "lower",
+    "note": "one run, after 11,000 steps",
+    "tolerance": 1.0,
+    "value": 0.000251
+   }
+  },
+  "hardware": {
+   "minutes": 8,
+   "reference": "1x RTX A6000"
+  },
+  "params": {
+   "epochs": 15000,
+   "n_collocation": 4096
+  },
+  "verdict": "matches the reference, relative L2 error 0.00025, after 11,000 steps"
+ },
+ "cfd-classical-cases-run-cases": {
+  "status": "failed"
+ },
+ "cfd-direct-from-stl-run": {
+  "status": "ok",
+  "trained": false
+ },
+ "chain-of-whys-chain-of-whys": {
+  "status": "ok",
+  "trained": false
+ },
+ "cinematic-flow-run": {
+  "status": "failed",
+  "version": "1.2.0",
+  "why": "program"
+ },
+ "condensation-falsification-run": {
+  "status": "ok",
+  "trained": false
+ },
+ "constitutive-trust-01-neural-material-trust": {
+  "status": "ok",
+  "trained": false
+ },
+ "constitutive-trust-02-neural-constitutive": {
+  "status": "ok",
+  "trained": true
+ },
+ "constraint-uncertainty-run": {
+  "status": "ok",
+  "trained": true
+ },
+ "control-cartpole-swing-up": {
+  "status": "ok",
+  "trained": false
+ },
+ "control-submarine-depth": {
+  "status": "ok",
+  "trained": false
+ },
+ "core-primitives-01-poisson-pinn": {
+  "status": "ok",
+  "trained": true
+ },
+ "core-primitives-02-operator-poisson-1d": {
+  "status": "ok",
+  "trained": true
+ },
+ "data-api-01-pinn-operator-inverse": {
+  "status": "ok",
+  "trained": true
+ },
+ "data-pipeline-01-physical-sample-basics": {
+  "status": "ok",
+  "trained": false
+ },
+ "data-pipeline-02-upd-dataloaders": {
+  "status": "ok",
+  "trained": false
+ },
+ "data-pipeline-03-prefetch-streaming-gpu": {
+  "status": "failed"
+ },
+ "data-pipeline-04-synth-pde-end-to-end": {
+  "status": "failed",
+  "why": "api"
+ },
+ "data-pipeline-05-cadquery-parametric-variants": {
+  "status": "failed",
+  "why": "api"
+ },
+ "data-pipeline-06-sharded-zarr-balanced-workers": {
+  "status": "failed",
+  "why": "api"
+ },
+ "data-pipeline-07-validation-and-quality-gates": {
+  "status": "failed",
+  "why": "api"
+ },
+ "data-pipeline-08-collate-pinn-factory-style-batches": {
+  "status": "ok",
+  "trained": false
+ },
+ "data-readiness-run": {
+  "status": "ok",
+  "trained": true
+ },
+ "design-from-intent-design-from-intent": {
+  "status": "ok",
+  "trained": false
+ },
+ "digital-twin-end-to-end-twin-on-real-sensors": {
+  "status": "ok",
+  "trained": false
+ },
+ "digital-twin-library-01-reference-systems": {
+  "status": "ok",
+  "trained": false
+ },
+ "dynamics-toolkit-dynamics-toolkit": {
+  "status": "ok",
+  "trained": true
+ },
+ "electrodynamics-01-laplace-capacitor": {
+  "status": "ok",
+  "trained": true
+ },
+ "electrodynamics-02-poisson-charge": {
+  "status": "ok",
+  "trained": true
+ },
+ "electrodynamics-03-electric-dipole": {
+  "status": "ok",
+  "trained": true
+ },
+ "electrodynamics-04-magnetostatics-wire": {
+  "status": "ok",
+  "trained": true
+ },
+ "electrodynamics-05-em-wave-1d": {
+  "status": "ok",
+  "trained": true
+ },
+ "electrodynamics-06-tm-waveguide": {
+  "status": "ok",
+  "trained": true
+ },
+ "electrodynamics-07-em-verification": {
+  "status": "ok",
+  "trained": false
+ },
+ "electrodynamics-08-fdtd-gallery": {
+  "status": "ok",
+  "trained": false
+ },
+ "electrodynamics-10-pmsm-prius": {
+  "status": "ok",
+  "trained": false,
+  "version": "1.2.0"
+ },
+ "electrodynamics-11-prius-drive": {
+  "status": "ok",
+  "trained": false,
+  "version": "1.2.0"
+ },
+ "electrodynamics-12-prius-rotor-design": {
+  "minutes": 7,
+  "status": "timeout"
+ },
+ "electrodynamics-13-prius-thermal": {
+  "status": "ok",
+  "trained": false,
+  "version": "1.2.0"
+ },
+ "electrodynamics-14-prius-getdp-crosscheck": {
+  "status": "failed",
+  "version": "1.2.0",
+  "why": "program"
+ },
+ "electrodynamics-15-prius-skew": {
+  "status": "ok",
+  "trained": false,
+  "version": "1.2.0"
+ },
+ "electrodynamics-16-prius-end-effects": {
+  "status": "failed",
+  "version": "1.2.0",
+  "why": "program"
+ },
+ "electrodynamics-17-prius-tolerances": {
+  "minutes": 7,
+  "status": "timeout"
+ },
+ "electrodynamics-18-emachine-slides": {
+  "status": "ok",
+  "trained": false
+ },
+ "electrodynamics-19-edge3d-verification": {
+  "status": "ok",
+  "trained": false
+ },
+ "electrodynamics-20-spm-skew-3d": {
+  "status": "ok",
+  "trained": false
+ },
+ "electrodynamics-21-team7": {
+  "status": "ok",
+  "trained": false
+ },
+ "electrodynamics-22-spm-end-effects-3d": {
+  "status": "ok",
+  "trained": false
+ },
+ "electrodynamics-23-magnet-eddy-segmentation": {
+  "status": "ok",
+  "trained": false
+ },
+ "electrodynamics-24-afpm-quasi3d": {
+  "status": "ok",
+  "trained": false
+ },
+ "electrodynamics-25-afpm-surrogates": {
+  "status": "ok",
+  "trained": false
+ },
+ "electrodynamics-26-charged-particles": {
+  "status": "ok",
+  "trained": false
+ },
+ "electrodynamics-27-spm-load-3d": {
+  "status": "ok",
+  "trained": false
+ },
+ "embedded-embedded-inference": {
+  "status": "ok",
+  "trained": true
+ },
+ "embedded-flight-embedded-flight": {
+  "status": "ok",
+  "trained": false
+ },
+ "end-to-end-01-upd-zarr-train-with-solvers": {
+  "status": "ok",
+  "trained": true
+ },
+ "end-to-end-02-mesh-to-train-points": {
+  "status": "ok",
+  "trained": true
+ },
+ "end-to-end-03-pinn-physics-loss-training": {
+  "status": "ok",
+  "trained": true
+ },
+ "end-to-end-04-cadquery-to-upd-zarr-train": {
+  "status": "hollow",
+  "why": "program"
+ },
+ "end-to-end-05-registry-train-and-infer": {
+  "status": "ok",
+  "trained": true
+ },
+ "end-to-end-06-stl-pipeline-heat": {
+  "status": "ok",
+  "trained": false
+ },
+ "end-to-end-ahmed-body-01-cfd-campaign": {
+  "status": "hollow",
+  "why": "program"
+ },
+ "end-to-end-ahmed-body-02-analysis": {
+  "status": "failed"
+ },
+ "end-to-end-ahmed-body-03-more-cfd": {
+  "status": "hollow",
+  "why": "program"
+ },
+ "end-to-end-ahmed-body-04-inverse": {
+  "status": "failed"
+ },
+ "end-to-end-ahmed-body-05-twin": {
+  "status": "failed"
+ },
+ "end-to-end-ahmed-body-06-visuals": {
+  "status": "failed"
+ },
+ "end-to-end-ahmed-body-07-report": {
+  "status": "ok",
+  "trained": false
+ },
+ "end-to-end-airfoil-trust-01-reference-campaign": {
+  "status": "hollow",
+  "why": "program"
+ },
+ "end-to-end-airfoil-trust-02-analysis": {
+  "status": "failed"
+ },
+ "end-to-end-airfoil-trust-03-physics-validation": {
+  "status": "failed",
+  "why": "file"
+ },
+ "end-to-end-airfoil-trust-04-validated-domain": {
+  "status": "failed",
+  "why": "file"
+ },
+ "end-to-end-airfoil-trust-05-camber-round": {
+  "status": "hollow",
+  "why": "program"
+ },
+ "end-to-end-airfoil-trust-06-revalidation": {
+  "status": "failed"
+ },
+ "end-to-end-airfoil-trust-07-report": {
+  "status": "failed",
+  "why": "file"
+ },
+ "end-to-end-airfoil-trust-make-video": {
+  "status": "ok",
+  "trained": false
+ },
+ "end-to-end-airfoil-trust-run-all": {
+  "status": "failed"
+ },
+ "end-to-end-airfrans-verification-01-cases": {
+  "status": "ok",
+  "trained": false
+ },
+ "end-to-end-airfrans-verification-02-simulate": {
+  "status": "failed"
+ },
+ "end-to-end-airfrans-verification-03-validate": {
+  "status": "ok",
+  "trained": false
+ },
+ "end-to-end-airfrans-verification-04-report": {
+  "status": "ok",
+  "trained": false
+ },
+ "end-to-end-hull-resistance-01-cfd-campaign": {
+  "minutes": 7,
+  "status": "timeout"
+ },
+ "end-to-end-hull-resistance-02-studio-pipeline": {
+  "status": "failed",
+  "why": "program"
+ },
+ "enso-forecasting-run-study": {
+  "minutes": 15,
+  "status": "timeout"
+ },
+ "estimator-thermal-surrogate-run": {
+  "status": "ok",
+  "trained": false,
+  "version": "1.2.0"
+ },
+ "f1-ai-engineering-studio-f1-doe": {
+  "status": "ok",
+  "trained": false
+ },
+ "f1-ai-engineering-studio-test-f1-doe": {
+  "status": "ok",
+  "trained": false
+ },
+ "first-example-first-example": {
+  "status": "ok",
+  "trained": true
+ },
+ "flight-dynamics-01-verification": {
+  "status": "ok",
+  "trained": false
+ },
+ "flight-dynamics-02-trim-and-stability": {
+  "status": "ok",
+  "trained": false
+ },
+ "flight-dynamics-03-takeoff": {
+  "status": "ok",
+  "trained": false
+ },
+ "flight-dynamics-04-turbulence-encounters": {
+  "status": "ok",
+  "trained": false,
+  "version": "1.2.0"
+ },
+ "flight-dynamics-05-render-clips": {
+  "status": "failed",
+  "why": "program"
+ },
+ "flight-dynamics-06-tables": {
+  "status": "ok",
+  "trained": false
+ },
+ "flight-dynamics-07-same-gust": {
+  "status": "ok",
+  "trained": false
+ },
+ "flight-dynamics-08-viewers": {
+  "status": "ok",
+  "trained": false
+ },
+ "flow-studio-build-examples": {
+  "status": "ok",
+  "trained": false,
+  "version": "1.2.0"
+ },
+ "flow-studio-run-examples": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "flow-studio-screenshots": {
+  "status": "failed",
+  "why": "program"
+ },
+ "fluidsbench-airfrans-run": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "fno-coldplate-external-validation": {
+  "status": "ok",
+  "trained": false
+ },
+ "fno-coldplate-multiseed-study": {
+  "status": "short",
+  "trained": true
+ },
+ "fno-coldplate-report-study": {
+  "status": "ok",
+  "trained": false
+ },
+ "fno-coldplate-run": {
+  "status": "ok",
+  "trained": true
+ },
+ "free-surface-01-runner-slope-study": {
+  "status": "failed",
+  "why": "program"
+ },
+ "freecad-openfoam-freecad-openfoam": {
+  "status": "failed",
+  "version": "1.2.0",
+  "why": "program"
+ },
+ "geomechanics-01-granular-column-collapse": {
+  "status": "ok",
+  "trained": false
+ },
+ "geometry-01-load-mesh-and-sample": {
+  "status": "ok",
+  "trained": false
+ },
+ "geometry-02-repair-and-simplify": {
+  "status": "ok",
+  "trained": false
+ },
+ "geometry-03-parametric-boolean-and-export-stl": {
+  "status": "ok",
+  "trained": false
+ },
+ "geometry-04-curvature-importance-sampling": {
+  "status": "ok",
+  "trained": false
+ },
+ "geometry-05-stl-domain-batchbuilder-inlet-outlet-wall": {
+  "status": "failed",
+  "why": "api"
+ },
+ "geometry-06-meshio-roundtrip-with-pointdata": {
+  "status": "failed",
+  "why": "api"
+ },
+ "geometry-07-csg-domain-demo": {
+  "status": "ok",
+  "trained": false
+ },
+ "geometry-08-open-cad-datasets-showcase": {
+  "status": "ok",
+  "trained": false
+ },
+ "geometry-09-surface-morphing-design-space": {
+  "status": "ok",
+  "trained": false
+ },
+ "geometry-library-01-caarc-building-wind-openfoam": {
+  "status": "hollow",
+  "version": "1.2.0",
+  "why": "program"
+ },
+ "geometry-library-02-wind-turbine-bem": {
+  "status": "ok",
+  "trained": false
+ },
+ "geometry-library-03-airliner-vlm": {
+  "status": "ok",
+  "trained": false
+ },
+ "geophysics-01-sphere-and-assimilation": {
+  "status": "ok",
+  "trained": true
+ },
+ "getting-started-01-harmonic-oscillator": {
+  "status": "ok",
+  "trained": true
+ },
+ "getting-started-02-damped-oscillator": {
+  "status": "ok",
+  "trained": true
+ },
+ "getting-started-03-heat-diffusion-1d": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "getting-started-04-wave-equation-1d": {
+  "minutes": 60,
+  "status": "timeout",
+  "version": "1.2.0"
+ },
+ "getting-started-05-logistic-growth": {
+  "status": "ok",
+  "trained": true
+ },
+ "getting-started-06-lotka-volterra": {
+  "status": "ok",
+  "trained": true
+ },
+ "getting-started-07-nonlinear-pendulum": {
+  "status": "ok",
+  "trained": true
+ },
+ "getting-started-08-van-der-pol": {
+  "status": "ok",
+  "trained": true
+ },
+ "getting-started-09-lorenz-system": {
+  "status": "ok",
+  "trained": true
+ },
+ "getting-started-10-coupled-oscillators": {
+  "status": "ok",
+  "trained": true
+ },
+ "granular-dem-01-mill-power-and-wear": {
+  "status": "ok",
+  "trained": false
+ },
+ "handoff-cases-make-zips": {
+  "status": "ok",
+  "trained": false
+ },
+ "hemodynamics-4dflow-run": {
+  "status": "short",
+  "trained": true
+ },
+ "hpo-experiments-00-quickstart-end-to-end": {
+  "status": "ok",
+  "trained": false
+ },
+ "hpo-experiments-01-discover": {
+  "status": "ok",
+  "trained": false
+ },
+ "hpo-experiments-02-build-kb": {
+  "status": "ok",
+  "trained": false
+ },
+ "hpo-experiments-03-extract": {
+  "status": "failed",
+  "why": "program"
+ },
+ "hpo-experiments-04-reproduce": {
+  "status": "failed",
+  "why": "program"
+ },
+ "hpo-experiments-05-local-search-over-chunks": {
+  "status": "ok",
+  "trained": false
+ },
+ "hpo-experiments-06-compare-chunking-settings": {
+  "status": "ok",
+  "trained": false
+ },
+ "hpo-experiments-07-export-problemdesign-from-extracted": {
+  "status": "failed",
+  "why": "program"
+ },
+ "inspection-01-eddy-current-pinn": {
+  "status": "ok",
+  "trained": true
+ },
+ "intent-to-study-intent-to-study": {
+  "status": "ok",
+  "trained": true
+ },
+ "latent-trusted-latent-surrogate": {
+  "status": "ok",
+  "trained": false
+ },
+ "lbm-01-sphere-wind-tunnel": {
+  "status": "ok",
+  "trained": false
+ },
+ "lpm-design-space-run": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "lpm-five-models-run": {
+  "status": "failed",
+  "version": "1.2.0"
+ },
+ "maritime-operability-build-dataset": {
+  "status": "ok",
+  "trained": false
+ },
+ "maritime-operability-maritime-operability": {
+  "status": "ok",
+  "trained": false
+ },
+ "mars-terraform-mars-terraform": {
+  "status": "ok",
+  "trained": false
+ },
+ "meshgraphnet-01-synthetic-diffusion": {
+  "status": "ok",
+  "trained": true
+ },
+ "meshgraphnet-02-cylinder-flow-deepmind": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "meshgraphnet-common": {
+  "status": "helper"
+ },
+ "model-zoo-quickstart": {
+  "status": "ok",
+  "trained": true
+ },
+ "modelica-01-modelica-to-fmu": {
+  "status": "failed",
+  "why": "program"
+ },
+ "modelica-02-ladle-surrogate": {
+  "status": "failed",
+  "why": "program"
+ },
+ "modelica-03-tank-inverse-pinn": {
+  "status": "failed",
+  "why": "program"
+ },
+ "modelica-fmi-compatibility": {
+  "status": "failed",
+  "why": "file"
+ },
+ "molecular-protein-on-gold": {
+  "status": "ok",
+  "trained": false
+ },
+ "motor-magnetics-01-spm-cogging-and-torque": {
+  "status": "ok",
+  "trained": false
+ },
+ "motor-magnetics-03-multiphysics3d-surrogate": {
+  "status": "nan",
+  "trained": false
+ },
+ "mujoco-quickstart": {
+  "status": "ok",
+  "trained": false
+ },
+ "multirotor-flight-expert-identification": {
+  "status": "ok",
+  "trained": false
+ },
+ "multirotor-flight-flight-safety": {
+  "status": "short",
+  "trained": false
+ },
+ "near-random-forecasting-render-visuals": {
+  "status": "failed",
+  "why": "program"
+ },
+ "near-random-forecasting-run-study": {
+  "status": "ok",
+  "trained": false
+ },
+ "non-hermitian-ep-tuning": {
+  "status": "ok",
+  "trained": false
+ },
+ "numerical-solvers-01-solvers-fft-feature-train": {
+  "status": "failed"
+ },
+ "numerical-solvers-02-solvers-hilbert-huang-decompose": {
+  "status": "failed",
+  "why": "api"
+ },
+ "numerical-solvers-03-solvers-fem-poisson-1d": {
+  "status": "failed",
+  "why": "api"
+ },
+ "numerical-solvers-04-solvers-fvm-advection-1d": {
+  "status": "failed",
+  "why": "api"
+ },
+ "numerical-solvers-05-solvers-catalog-and-adapters": {
+  "status": "ok",
+  "trained": false
+ },
+ "numerical-solvers-06-solvers-decomp-demo": {
+  "status": "failed",
+  "why": "api"
+ },
+ "numerical-solvers-07-solver-sph-demo": {
+  "status": "failed",
+  "why": "api"
+ },
+ "numerical-solvers-08-solver-fdm-demo": {
+  "status": "failed",
+  "why": "api"
+ },
+ "numerical-solvers-09-solver-lmb-demo": {
+  "status": "failed",
+  "why": "api"
+ },
+ "numerical-solvers-10-solver-spectral-demo": {
+  "status": "failed"
+ },
+ "numerical-solvers-11-cad-cfd-pipeline-demo": {
+  "status": "failed",
+  "why": "api"
+ },
+ "numerical-solvers-12-molecular-dynamics-lj-gas": {
+  "status": "ok",
+  "trained": false
+ },
+ "numerical-solvers-13-shallow-water-twin3d-browser-demo": {
+  "status": "serves"
+ },
+ "numerical-solvers-14-integral-equations-nystrom": {
+  "status": "ok",
+  "trained": true
+ },
+ "nvh-bracket-run": {
+  "status": "ok",
+  "trained": false
+ },
+ "nvidia-01-omniverse-pump-pipeline-run": {
+  "status": "ok",
+  "trained": false
+ },
+ "nvidia-02-physicsnemo-plume-rollout-run": {
+  "status": "ok",
+  "trained": true
+ },
+ "nvidia-03-robotsim-pick-and-place-run": {
+  "status": "ok",
+  "trained": false
+ },
+ "nvidia-04-worldmodel-physics-video-run": {
+  "status": "short",
+  "trained": true
+ },
+ "nvidia-05-brep-plate-with-hole-run": {
+  "status": "ok",
+  "trained": false,
+  "version": "1.2.0"
+ },
+ "nvidia-06-model-services-zoo-run": {
+  "status": "failed",
+  "why": "file"
+ },
+ "nvidia-07-omniverse-physicsnemo-coldplate-run": {
+  "status": "ok",
+  "trained": true
+ },
+ "nvidia-08-robotsim-physicsnemo-learned-dynamics-run": {
+  "status": "ok",
+  "trained": true
+ },
+ "nvidia-09-worldmodel-physicsnemo-state-run": {
+  "status": "ok",
+  "trained": true
+ },
+ "nvidia-10-brep-physicsnemo-heatsink-run": {
+  "status": "ok",
+  "trained": true
+ },
+ "nvidia-11-model-services-physicsnemo-operator-run": {
+  "status": "ok",
+  "trained": true
+ },
+ "nvidia-12-omniverse-robotsim-arm-run": {
+  "status": "ok",
+  "trained": false,
+  "version": "1.2.0"
+ },
+ "nvidia-13-omniverse-worldmodel-inspection-run": {
+  "status": "short",
+  "trained": true
+ },
+ "nvidia-14-brep-omniverse-bracket-run": {
+  "status": "ok",
+  "trained": false
+ },
+ "nvidia-15-model-services-brep-bracket-run": {
+  "status": "ok",
+  "trained": false
+ },
+ "nvidia-16-omniverse-physicsnemo-brep-heatsink-run": {
+  "status": "ok",
+  "trained": true
+ },
+ "nvidia-17-omniverse-robotsim-worldmodel-perception-run": {
+  "status": "ok",
+  "trained": true
+ },
+ "nvidia-18-all-stacks-heatsink-cell-run": {
+  "status": "ok",
+  "trained": true
+ },
+ "offshore-digital-twin-benchmark": {
+  "status": "helper"
+ },
+ "offshore-digital-twin-export": {
+  "status": "helper"
+ },
+ "offshore-digital-twin-offshore-twin": {
+  "status": "helper"
+ },
+ "offshore-digital-twin-scenario-library": {
+  "status": "helper"
+ },
+ "offshore-digital-twin-scenarios": {
+  "status": "helper"
+ },
+ "offshore-digital-twin-solvers": {
+  "status": "helper"
+ },
+ "offshore-digital-twin-surrogate": {
+  "status": "helper"
+ },
+ "offshore-digital-twin-test-components": {
+  "status": "ok",
+  "trained": false
+ },
+ "offshore-digital-twin-test-export": {
+  "status": "ok",
+  "trained": false
+ },
+ "offshore-digital-twin-test-offshore-twin": {
+  "status": "ok",
+  "trained": false
+ },
+ "offshore-digital-twin-test-scenarios": {
+  "status": "ok",
+  "trained": false
+ },
+ "offshore-digital-twin-test-transient": {
+  "status": "ok",
+  "trained": false
+ },
+ "offshore-digital-twin-transient": {
+  "status": "helper"
+ },
+ "offshore-digital-twin-verification": {
+  "status": "helper"
+ },
+ "open-surrogate-lab-01-bring-your-own-dataset": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "openfoam-campaign-make-base": {
+  "status": "ok",
+  "trained": false
+ },
+ "optimizer-curse-run": {
+  "status": "ok",
+  "trained": false
+ },
+ "pde-environment-01-laplace2d-manual": {
+  "status": "ok",
+  "trained": false
+ },
+ "pde-environment-02-burgers1d-ic": {
+  "status": "ok",
+  "trained": false
+ },
+ "pde-environment-03-elasticity3d-stl-fixed": {
+  "status": "ok",
+  "trained": false
+ },
+ "pde-environment-03-ns2d-channel-tags": {
+  "status": "ok",
+  "trained": false
+ },
+ "pde-environment-04-heat3d-stl-box": {
+  "status": "ok",
+  "trained": false
+ },
+ "pde-environment-05-kepler-orbit-validation": {
+  "status": "ok",
+  "trained": true
+ },
+ "pde-environment-06-space-debris-cw-validation": {
+  "status": "ok",
+  "trained": true
+ },
+ "pde-environment-07-tagged-presets-real-geometry": {
+  "status": "ok",
+  "trained": true
+ },
+ "pde-environment-utils": {
+  "status": "helper"
+ },
+ "physics-audit-pipe-regimes": {
+  "status": "ok",
+  "trained": false
+ },
+ "physics-check-generate": {
+  "status": "ok",
+  "trained": false
+ },
+ "physics-condensation-run-benchmark": {
+  "status": "ok",
+  "trained": false
+ },
+ "physics-data-schema-01-pdebench-bundle": {
+  "status": "ok",
+  "trained": false
+ },
+ "physics-db-00-quickstart-inspect": {
+  "status": "failed",
+  "why": "program"
+ },
+ "physics-db-01-pdb-nasa-power-daily-to-upd": {
+  "status": "ok",
+  "trained": false
+ },
+ "physics-db-02-build-upd-earthaccess-sharded": {
+  "status": "failed",
+  "why": "program"
+ },
+ "physics-db-03-offline-synthetic-upd-pipeline": {
+  "status": "failed",
+  "why": "api"
+ },
+ "physics-db-04-load-catalog-and-convert-to-physicalsample": {
+  "status": "failed",
+  "why": "file"
+ },
+ "physics-db-05-pinn-sampling-from-upd-shard": {
+  "status": "failed",
+  "why": "file"
+ },
+ "physics-db-06-supervised-tiny-train-from-upd": {
+  "status": "failed",
+  "why": "file"
+ },
+ "physics-ensemble-compare-lookahead-gif": {
+  "status": "ok",
+  "trained": true
+ },
+ "physics-ensemble-five-model-families-gif": {
+  "status": "ok",
+  "trained": true
+ },
+ "physics-ensemble-fno-pinn-gnn-solvers": {
+  "status": "ok",
+  "trained": true
+ },
+ "physics-ensemble-multiscale-turbulence": {
+  "minutes": 7,
+  "status": "timeout"
+ },
+ "physics-ensemble-sensor-noise-gif": {
+  "status": "ok",
+  "trained": true
+ },
+ "physics-learning-verification-run-study": {
+  "status": "ok",
+  "trained": false
+ },
+ "physics-module-01-coarse-fem-plus-neural-correction": {
+  "status": "ok",
+  "trained": true
+ },
+ "physics-optimizer-01-constrained-shape-six-methods": {
+  "status": "ok",
+  "trained": true
+ },
+ "physics-query-run-demo": {
+  "status": "ok",
+  "trained": false
+ },
+ "pict-cavity-run": {
+  "status": "ok",
+  "trained": false
+ },
+ "pinn-solver-01-symbolic-loss-basic": {
+  "status": "ok",
+  "trained": false
+ },
+ "pinn-solver-02-compiler-poisson-2d": {
+  "status": "ok",
+  "trained": true
+ },
+ "pinn-solver-03-compiler-burgers-1d": {
+  "status": "ok",
+  "trained": true
+ },
+ "pinn-solver-03-symbolic-pde-hard-bc": {
+  "status": "ok",
+  "trained": true
+ },
+ "pinn-solver-04-factory-inverse-parameter-heat-1d": {
+  "status": "ok",
+  "trained": true
+ },
+ "pinn-solver-05-upd-dataset-data-only-regression": {
+  "status": "ok",
+  "trained": true
+ },
+ "pinn-solver-06-compiler-wave-1d": {
+  "status": "ok",
+  "trained": true
+ },
+ "pinn-solver-06-domino-time-marching-demo": {
+  "status": "ok",
+  "trained": true
+ },
+ "pinn-solver-06-open-meteo-climate-twin": {
+  "status": "ok",
+  "trained": true
+ },
+ "pinn-solver-07-interface-bc-conjugate-heat-transfer": {
+  "status": "ok",
+  "trained": true
+ },
+ "pinneapple-benchmark-01-pde-comparison": {
+  "minutes": 7,
+  "status": "timeout"
+ },
+ "pinneapple-benchmark-02-inverse-benchmark": {
+  "status": "failed",
+  "why": "api"
+ },
+ "pinneapple-cosim-01-spring-mass-pinn": {
+  "status": "ok",
+  "trained": true
+ },
+ "pipeline-leak-pipeline-leak": {
+  "status": "ok",
+  "trained": false
+ },
+ "planetary-defence-apophis-deflection": {
+  "status": "short",
+  "trained": false
+ },
+ "potential-co2-01-run-study": {
+  "status": "ok",
+  "trained": false
+ },
+ "potential-co2-02-report": {
+  "status": "ok",
+  "trained": false
+ },
+ "problem-designer-03-offline-spec-to-report": {
+  "status": "ok",
+  "trained": false
+ },
+ "problem-designer-04-custom-provider-mock-end-to-end": {
+  "status": "ok",
+  "trained": false
+ },
+ "problem-designer-05-batch-generate-reports": {
+  "status": "failed"
+ },
+ "proof-graph-pt-chain-no-go": {
+  "status": "ok",
+  "trained": false
+ },
+ "pump-surrogate-demo-01-pipeline": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "qualitative-01-heat-sink-fins": {
+  "status": "ok",
+  "trained": false
+ },
+ "qualitative-02-beam-stiffness-per-mass": {
+  "status": "ok",
+  "trained": false
+ },
+ "qualitative-03-ahmed-slant": {
+  "status": "ok",
+  "trained": false
+ },
+ "quality-diversity-heat-sink-failure-map": {
+  "status": "ok",
+  "trained": true
+ },
+ "quickstart-01-first-look": {
+  "status": "ok",
+  "trained": false
+ },
+ "quickstart-02-solve-and-compare": {
+  "status": "ok",
+  "trained": true
+ },
+ "quickstart-03-trust-card": {
+  "status": "ok",
+  "trained": false
+ },
+ "quickstart-04-own-problem-and-data": {
+  "status": "ok",
+  "trained": true
+ },
+ "quickstart-05-inverse-problem": {
+  "status": "ok",
+  "trained": false
+ },
+ "quickstart-06-use-the-model": {
+  "status": "ok",
+  "trained": true
+ },
+ "quickstart-07-benchmark-models": {
+  "status": "ok",
+  "trained": true
+ },
+ "quickstart-08-uncertainty-and-validation": {
+  "status": "ok",
+  "trained": true
+ },
+ "quickstart-09-industrial-preset": {
+  "status": "ok",
+  "trained": false
+ },
+ "quickstart-10-digital-twin": {
+  "status": "ok",
+  "trained": true
+ },
+ "quickstart-11-visualisation": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "quickstart-12-text-to-twin": {
+  "status": "ok",
+  "trained": true
+ },
+ "quickstart-13-variants-benchmark-inverse": {
+  "status": "ok",
+  "trained": true
+ },
+ "reactor-twin-reactor-twin-benchmark": {
+  "status": "ok",
+  "trained": false
+ },
+ "real-world-thermal-download-kit": {
+  "status": "ok",
+  "trained": false
+ },
+ "real-world-thermal-run-cross-campaign": {
+  "status": "failed"
+ },
+ "reproductions-binns-lagergren2020-binn": {
+  "minutes": 7,
+  "status": "timeout"
+ },
+ "reproductions-binns-lagergren2020-classical": {
+  "status": "ok",
+  "trained": false
+ },
+ "reproductions-deflorio2024-run-deflorio": {
+  "status": "ok",
+  "trained": false
+ },
+ "reproductions-gated-xtfc-dwivedi2025-run-gated": {
+  "status": "ok",
+  "trained": false
+ },
+ "reproductions-pinnsformer-zhao2024-run-pinnsformer": {
+  "status": "ok",
+  "trained": true
+ },
+ "reproductions-sbinn-daneker2022-run": {
+  "minutes": 7,
+  "status": "timeout"
+ },
+ "reproductions-schiassi-epi2020-run-epi": {
+  "status": "ok",
+  "trained": false
+ },
+ "reproductions-xtfc-schiassi2021-run-baselines": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "reproductions-xtfc-schiassi2021-run-xtfc": {
+  "status": "short",
+  "trained": false
+ },
+ "rigid-body-newton-quickstart": {
+  "status": "ok",
+  "trained": false
+ },
+ "rocket-launch-01-verification": {
+  "status": "ok",
+  "trained": false
+ },
+ "rocket-launch-02-mission": {
+  "status": "ok",
+  "trained": false
+ },
+ "rocket-launch-03-flight-views": {
+  "status": "ok",
+  "trained": false
+ },
+ "rocket-launch-04-mission-control": {
+  "status": "ok",
+  "trained": false
+ },
+ "security-01-secure-physics-ai-pipeline": {
+  "status": "ok",
+  "trained": true
+ },
+ "security-02-physics-residual-fdi": {
+  "status": "ok",
+  "trained": false
+ },
+ "solve-black-scholes-1d": {
+  "expected": {
+   "eval/rel_l2": {
+    "direction": "lower",
+    "note": "one run, after 19,000 steps",
+    "tolerance": 1.0,
+    "value": 0.0437
+   }
+  },
+  "hardware": {
+   "minutes": 13,
+   "reference": "1x RTX PRO 4000"
+  },
+  "params": {
+   "epochs": 20000,
+   "n_collocation": 4096
+  },
+  "verdict": "matches the reference, relative L2 error 0.044, after 19,000 steps"
+ },
+ "solve-burgers-1d": {
+  "expected": {
+   "eval/rel_l2": {
+    "direction": "lower",
+    "note": "one run, after 11,000 steps",
+    "tolerance": 1.0,
+    "value": 0.000264
+   }
+  },
+  "hardware": {
+   "minutes": 5,
+   "reference": "1x RTX PRO 4500"
+  },
+  "params": {
+   "epochs": 15000,
+   "n_collocation": 4096
+  },
+  "verdict": "matches the reference, relative L2 error 0.00026, after 11,000 steps"
+ },
+ "solve-em-cylinder-scattering": {
+  "expected": {
+   "eval/rel_l2": {
+    "direction": "lower",
+    "note": "one run, after 12,000 steps",
+    "tolerance": 1.0,
+    "value": 0.19
+   }
+  },
+  "hardware": {
+   "minutes": 24,
+   "reference": "1x RTX PRO 4500"
+  },
+  "params": {
+   "epochs": 15000,
+   "n_collocation": 4096
+  },
+  "verdict": "differs from the reference, relative L2 error 0.19, after 12,000 steps"
+ },
+ "solve-em-tm-cavity": {
+  "expected": {
+   "eval/rel_l2": {
+    "direction": "lower",
+    "note": "one run, after 6,000 steps",
+    "tolerance": 1.0,
+    "value": 1.25
+   }
+  },
+  "hardware": {
+   "minutes": 4,
+   "reference": "1x RTX PRO 4500"
+  },
+  "params": {
+   "epochs": 15000,
+   "n_collocation": 4096
+  },
+  "verdict": "differs from the reference, relative L2 error 1.2, after 6,000 steps"
+ },
+ "solve-em-tm-cavity-integral": {
+  "expected": {
+   "eval/rel_l2": {
+    "direction": "lower",
+    "note": "one run, after 6,000 steps",
+    "tolerance": 1.0,
+    "value": 1.25
+   }
+  },
+  "hardware": {
+   "minutes": 13,
+   "reference": "1x RTX A6000"
+  },
+  "params": {
+   "epochs": 15000,
+   "n_collocation": 4096
+  },
+  "verdict": "differs from the reference, relative L2 error 1.2, after 6,000 steps"
+ },
+ "solve-em-two-dielectric-capacitor": {
+  "expected": {
+   "eval/rel_l2": {
+    "direction": "lower",
+    "note": "one run, after 7,000 steps",
+    "tolerance": 1.0,
+    "value": 0.0393
+   }
+  },
+  "hardware": {
+   "minutes": 9,
+   "reference": "1x RTX A6000"
+  },
+  "params": {
+   "epochs": 15000,
+   "n_collocation": 4096
+  },
+  "verdict": "matches the reference, relative L2 error 0.039, after 7,000 steps"
+ },
+ "solve-em-two-dielectric-capacitor-differential": {
+  "expected": {
+   "eval/rel_l2": {
+    "direction": "lower",
+    "note": "one run, after 10,000 steps",
+    "tolerance": 1.0,
+    "value": 0.11
+   }
+  },
+  "hardware": {
+   "minutes": 8,
+   "reference": "1x RTX A6000"
+  },
+  "params": {
+   "epochs": 15000,
+   "n_collocation": 4096
+  },
+  "verdict": "differs from the reference, relative L2 error 0.11, after 10,000 steps"
+ },
+ "solve-em-wire-az": {
+  "expected": {
+   "eval/rel_l2": {
+    "direction": "lower",
+    "note": "one run, after 10,000 steps",
+    "tolerance": 1.0,
+    "value": 0.000143
+   }
+  },
+  "hardware": {
+   "minutes": 8,
+   "reference": "1x RTX A6000"
+  },
+  "params": {
+   "epochs": 15000,
+   "n_collocation": 4096
+  },
+  "verdict": "matches the reference, relative L2 error 0.00014, after 10,000 steps"
+ },
+ "solver-api-01-classical-vs-pinn": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "solvers-01-time-series-decompositions": {
+  "status": "failed",
+  "why": "program"
+ },
+ "solvers-02-sph-box": {
+  "status": "ok",
+  "trained": false
+ },
+ "solvers-03-poisson-solvers": {
+  "status": "ok",
+  "trained": false
+ },
+ "sports-01-ball-flight": {
+  "status": "short",
+  "trained": false
+ },
+ "sports-02-pitch-control": {
+  "status": "ok",
+  "trained": false
+ },
+ "sports-03-player-kinematics": {
+  "status": "short",
+  "trained": false
+ },
+ "sports-04-expected-goals": {
+  "status": "ok",
+  "trained": false
+ },
+ "sports-05-verdict": {
+  "status": "ok",
+  "trained": false
+ },
+ "structural-dynamics-01-mass-spring-damper": {
+  "status": "ok",
+  "trained": true
+ },
+ "structural-ingestion-run": {
+  "status": "ok",
+  "trained": false
+ },
+ "studio-01-any-result-in-3d": {
+  "status": "ok",
+  "trained": false
+ },
+ "studio-02-ahmed-body-cfd": {
+  "status": "ok",
+  "trained": false
+ },
+ "studio-03-airliner-with-cfd": {
+  "status": "ok",
+  "trained": false
+ },
+ "studio-04-road-car-cfd": {
+  "status": "ok",
+  "trained": false
+ },
+ "studio-05-launch-vehicle-cfd": {
+  "status": "ok",
+  "trained": false
+ },
+ "studio-06-formula-car-cfd": {
+  "status": "ok",
+  "trained": false
+ },
+ "studio-07-lunar-rover-dashboard": {
+  "status": "short",
+  "trained": false
+ },
+ "surrogate-pipeline-01-parametric-surrogate": {
+  "status": "ok",
+  "trained": true
+ },
+ "surrogate-pipeline-02-physics-only-pinn": {
+  "status": "ok",
+  "trained": true
+ },
+ "surrogate-pipeline-03-symbolic-heat": {
+  "status": "ok",
+  "trained": true
+ },
+ "surrogate-pipeline-04-yaml-and-cli": {
+  "status": "ok",
+  "trained": false
+ },
+ "surrogate-pipeline-05-every-kind-of-surrogate": {
+  "status": "ok",
+  "trained": true
+ },
+ "surrogate-pipeline-06-case-matrix": {
+  "status": "ok",
+  "trained": true
+ },
+ "surrogate-pipeline-07-aircraft-and-crash": {
+  "minutes": 7,
+  "status": "timeout"
+ },
+ "suspension-elastokinematics-01-corner-design": {
+  "status": "ok",
+  "trained": false
+ },
+ "sustainability-island-run": {
+  "status": "ok",
+  "trained": false
+ },
+ "systems-01-component-library-toolbox": {
+  "status": "ok",
+  "trained": true
+ },
+ "time-series-00-quickstart": {
+  "status": "ok",
+  "trained": false
+ },
+ "time-series-01-fno": {
+  "status": "ok",
+  "trained": true
+ },
+ "time-series-02-full-pipeline": {
+  "status": "nan",
+  "trained": true
+ },
+ "time-series-03-audit-and-features": {
+  "status": "failed",
+  "why": "api"
+ },
+ "time-series-04-backtest-baselines": {
+  "status": "failed",
+  "why": "api"
+ },
+ "time-series-05-quantile-uncertainty": {
+  "status": "ok",
+  "trained": true
+ },
+ "time-series-06-custom-model-registry": {
+  "status": "ok",
+  "trained": false
+ },
+ "time-series-07-fft-lstm-hybrid": {
+  "status": "ok",
+  "trained": true
+ },
+ "time-series-08-hht-lstm-hybrid": {
+  "status": "ok",
+  "trained": true
+ },
+ "time-series-adaptive-forecasting": {
+  "status": "ok",
+  "trained": false
+ },
+ "topology-optimization-01-mbb-beam": {
+  "status": "ok",
+  "trained": false
+ },
+ "topology-optimization-02-heat-and-stokes-flow": {
+  "status": "ok",
+  "trained": false
+ },
+ "topology-optimization-03-reluctance-rotor": {
+  "status": "ok",
+  "trained": false
+ },
+ "trainer-01-audited-training": {
+  "status": "ok",
+  "trained": true
+ },
+ "trainer-02-datamodule-splits-preprocess": {
+  "status": "ok",
+  "trained": true
+ },
+ "trainer-03-physics-aware-pinn-ode": {
+  "status": "ok",
+  "trained": true
+ },
+ "trainer-04-resume-infer-and-plot": {
+  "status": "ok",
+  "trained": true
+ },
+ "trainer-05-ddp-torchrun": {
+  "status": "ok",
+  "trained": true
+ },
+ "trust-every-step-run": {
+  "status": "failed"
+ },
+ "usd-structural-surrogate-run": {
+  "status": "ok",
+  "trained": false
+ },
+ "validation-01-pinn-heat-conduction": {
+  "status": "ok",
+  "trained": true
+ },
+ "validation-02-fno-darcy-onnx": {
+  "status": "ok",
+  "trained": true
+ },
+ "validation-03-deeponet-fno-reaction-diffusion": {
+  "status": "ok",
+  "trained": true
+ },
+ "validation-04-meshgraphnet-elasticity": {
+  "status": "ok",
+  "trained": true
+ },
+ "validation-05-pod-dmd-cylinder-wake": {
+  "status": "ok",
+  "trained": false
+ },
+ "validation-06-opinf-weather-advection": {
+  "status": "ok",
+  "trained": false
+ },
+ "validation-07-mlp-zoo-heatsink-convection": {
+  "status": "ok",
+  "trained": false
+ },
+ "validation-08-gaussian-process-fin-convection": {
+  "status": "ok",
+  "trained": false
+ },
+ "validation-09-neural-ode-molecular-dynamics": {
+  "status": "ok",
+  "trained": true
+ },
+ "validation-10-diffusion-darcy-generative": {
+  "status": "ok",
+  "trained": true
+ },
+ "validation-11-physicsnemo-fno-magnetostatics": {
+  "status": "ok",
+  "trained": true
+ },
+ "validation-12-regression-cantilever-modal": {
+  "status": "ok",
+  "trained": true
+ },
+ "validation-arena-external-model": {
+  "status": "ok",
+  "trained": false
+ },
+ "validation-arena-run-arena": {
+  "status": "ok",
+  "trained": false
+ },
+ "visualizations-init": {
+  "status": "helper"
+ },
+ "visualizations-run-all": {
+  "minutes": 7,
+  "status": "timeout"
+ },
+ "visualizations-viz-01-flow-cylinder": {
+  "status": "nan",
+  "trained": true
+ },
+ "visualizations-viz-02-heat-2d": {
+  "status": "ok",
+  "trained": true
+ },
+ "visualizations-viz-03-vortex-dynamics": {
+  "status": "ok",
+  "trained": false
+ },
+ "visualizations-viz-04-phase-field": {
+  "status": "ok",
+  "trained": false
+ },
+ "visualizations-viz-05-wave-2d": {
+  "status": "ok",
+  "trained": true
+ },
+ "visualizations-viz-06-structural": {
+  "status": "ok",
+  "trained": true,
+  "version": "1.2.0"
+ },
+ "vortex-domains-cylinder-verification": {
+  "status": "ok",
+  "trained": false
+ },
+ "vortex-domains-naca0012-spoiler": {
+  "status": "nan",
+  "trained": false
+ },
+ "warp-drive-warp-drive": {
+  "status": "ok",
+  "trained": false
+ },
+ "weather-forecasting-hurricane-ian": {
+  "status": "ok",
+  "trained": false
+ },
+ "weather-forecasting-run-use-cases": {
+  "status": "failed",
+  "why": "api"
+ },
+ "weather-forecasting-score-baselines": {
+  "status": "failed"
+ },
+ "wind-farm-penmanshiel-run-poc": {
+  "status": "short",
+  "trained": true
+ },
+ "worldmodel-01-generate-train-evaluate": {
+  "status": "short",
+  "trained": true
+ }
+}

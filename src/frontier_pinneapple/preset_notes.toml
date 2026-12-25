@@ -1,0 +1,27 @@
+# SPDX-License-Identifier: Apache-2.0
+# What a user has to know about a problem preset of PINNeAPPle 1.2.0 before running it. The
+# text is part of the example's description. Found by reading the preset and the compiled loss.
+
+[undriven]
+text = "As published nothing drives this problem, so its solution is constant."
+presets = ["laplace_2d", "von_mises_2d", "wave_ultrasound_3d", "climate_atmosphere_2d", "axisymmetric_linear_elasticity_2d"]
+
+[needs_source]
+text = "As published this preset has no source, so its solution is zero everywhere; the example with a source is the one to run."
+presets = ["poisson_2d", "helmholtz_acoustics_3d", "transient_heat_3d", "linear_elasticity_3d_industry", "climate_ocean_gyre"]
+
+[needs_density]
+text = "PINNeAPPle's solver does not pass the halo's density to this preset, so it solves for an empty box; the dark-matter halo example has it."
+presets = ["nfw_dark_matter_potential"]
+
+[traction]
+text = "The load is written in pascals, but PINNeAPPle 1.2.0 applies it as the slope of the displacement: the displacements are not physical values (reported to PINNeAPPle as issue 3763)."
+presets = ["plane_stress_2d", "linear_elasticity_3d", "rotary_coupling_torsion", "threaded_coupling_tc50_pin", "threaded_coupling_tc50_box", "threaded_coupling_tc50_rotating", "thick_walled_cylinder_lame"]
+
+[contradiction]
+text = "The face at the smallest x is asked to be at 0 and at 1 at the same time, so no field meets all conditions."
+presets = ["steady_heat_conduction_3d"]
+
+[heat_capacity]
+text = "PINNeAPPle 1.2.0 gets no heat capacity for this preset and uses 1, so heat spreads about a million times too fast: the start is over before the network can resolve it, and it does not meet its initial condition."
+presets = ["crystal_phonon"]

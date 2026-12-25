@@ -1,0 +1,17 @@
+schema = 1
+id = "frontier-pinneapple"
+kind = "framework"
+category = "physics-ml"
+name = "PINNeAPPle"
+version = "0.1.0"
+licence = "Apache-2.0"
+data_model_version = "1.1"
+description = "PINNeAPPle's problem presets, model registry and every example of its repository as Frontier runs: live metrics, reference checks, export and 2D/3D fields."
+tags = ["pinn", "neural-operators", "physics-ml", "examples"]
+
+[api]
+sdk = ">=1.1,<2"
+frameworks = ">=1,<2"
+
+[frameworks]
+pinneapple = "frontier_pinneapple"

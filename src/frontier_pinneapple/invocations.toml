@@ -1,0 +1,265 @@
+# SPDX-License-Identifier: Apache-2.0
+# How Frontier starts the example scripts that do not run without arguments. A script that is
+# not listed runs with none. Paths are relative to the root of the PINNeAPPle repository.
+#
+# args    arguments of the script
+# before  steps that prepare its input, each skipped when the file or folder `makes` exists:
+#         run = [script, arguments...]   another example script
+#         fetch = "https://..."          a public file, kept as `makes`
+# needs   what the script needs that a run cannot prepare; it is reported, not started,
+#         until params.args (or the environment variable `key`) says otherwise
+#
+# how      how to provide that, for the error message
+# defect   an error of PINNeAPPle 1.2.0 that stops the script or makes its result wrong
+# note     what a reader of the script's numbers has to know; it is part of the example's
+#          description and of the run's record
+# env      environment variables of the script
+# torchrun true: started with PyTorch's launcher, one process per GPU
+#
+# An argument "newest:<pattern>" is the newest file or folder that matches the pattern.
+# Sizes are the smallest that still show the whole example; params.args replaces them.
+
+["examples/black_hole_weather/simulate.py"]
+args = ["--out", "examples/black_hole_weather/out/runs", "--name", "SS0.1", "--alpha", "0.1", "--t-end", "2400"]
+
+["examples/black_hole_weather/train_forecaster.py"]
+args = ["--runs", "examples/black_hole_weather/out/runs", "--train", "SS0.1", "--out", "examples/black_hole_weather/out/one", "--epochs", "3", "--filters", "16", "--stride", "1"]
+before = [
+  { run = ["examples/black_hole_weather/simulate.py", "--out", "examples/black_hole_weather/out/runs", "--name", "SS0.1", "--alpha", "0.1", "--t-end", "2400"], makes = "examples/black_hole_weather/out/runs/SS0.1/mdot.npy" },
+]
+
+["examples/black_hole_weather/evaluate.py"]
+args = ["--runs", "examples/black_hole_weather/out/runs", "--model", "examples/black_hole_weather/out/one", "--test", "SS0.1", "--split", "test", "--blocks", "3", "--starts", "4", "--out", "examples/black_hole_weather/out/one/eval"]
+before = [
+  { run = ["examples/black_hole_weather/simulate.py", "--out", "examples/black_hole_weather/out/runs", "--name", "SS0.1", "--alpha", "0.1", "--t-end", "2400"], makes = "examples/black_hole_weather/out/runs/SS0.1/mdot.npy" },
+  { run = ["examples/black_hole_weather/train_forecaster.py", "--runs", "examples/black_hole_weather/out/runs", "--train", "SS0.1", "--out", "examples/black_hole_weather/out/one", "--epochs", "3", "--filters", "16", "--stride", "1"], makes = "examples/black_hole_weather/out/one/forecaster.pt" },
+]
+
+["examples/black_hole_weather/family.py"]
+args = ["--runs", "examples/black_hole_weather/out/runs", "--train", "SS0.1", "--val", "SS0.2", "--test", "SS0.3", "--out", "examples/black_hole_weather/out/family", "--epochs", "1", "--t-min", "400", "--blocks", "2", "--dmd-ranks", "5"]
+before = [
+  { run = ["examples/black_hole_weather/simulate.py", "--out", "examples/black_hole_weather/out/runs", "--name", "SS0.1", "--alpha", "0.1", "--t-end", "2400"], makes = "examples/black_hole_weather/out/runs/SS0.1/mdot.npy" },
+  { run = ["examples/black_hole_weather/simulate.py", "--out", "examples/black_hole_weather/out/runs", "--name", "SS0.2", "--alpha", "0.2", "--t-end", "2400"], makes = "examples/black_hole_weather/out/runs/SS0.2/mdot.npy" },
+  { run = ["examples/black_hole_weather/simulate.py", "--out", "examples/black_hole_weather/out/runs", "--name", "SS0.3", "--alpha", "0.3", "--t-end", "2400"], makes = "examples/black_hole_weather/out/runs/SS0.3/mdot.npy" },
+]
+
+["examples/black_hole_weather/convergence.py"]
+args = ["--runs", "examples/black_hole_weather/out/conv", "--levels", "48", "64", "86", "--seeds", "0", "--t0", "400", "--t1", "800", "--out", "examples/black_hole_weather/out/convergence.json"]
+before = [
+  { run = ["examples/black_hole_weather/simulate.py", "--out", "examples/black_hole_weather/out/conv", "--name", "conv_n48_s0", "--nr", "48", "--ntheta", "24", "--t-end", "800", "--perturbation-kind", "modes"], makes = "examples/black_hole_weather/out/conv/conv_n48_s0/mdot.npy" },
+  { run = ["examples/black_hole_weather/simulate.py", "--out", "examples/black_hole_weather/out/conv", "--name", "conv_n64_s0", "--nr", "64", "--ntheta", "32", "--t-end", "800", "--perturbation-kind", "modes"], makes = "examples/black_hole_weather/out/conv/conv_n64_s0/mdot.npy" },
+  { run = ["examples/black_hole_weather/simulate.py", "--out", "examples/black_hole_weather/out/conv", "--name", "conv_n86_s0", "--nr", "86", "--ntheta", "43", "--t-end", "800", "--perturbation-kind", "modes"], makes = "examples/black_hole_weather/out/conv/conv_n86_s0/mdot.npy" },
+]
+
+["examples/black_hole_weather/skill.py"]
+args = ["--models", "examples/black_hole_weather/out/zoo", "--blocks", "4", "--dmd-ranks", "5", "10", "--out", "examples/black_hole_weather/out/skill"]
+before = [
+  { run = ["examples/black_hole_weather/train_forecaster.py", "--dataset", "blackhole_riaf_density_256", "--out", "examples/black_hole_weather/out/zoo", "--epochs", "1", "--filters", "16", "--samples-per-epoch", "64"], makes = "examples/black_hole_weather/out/zoo/forecaster.pt" },
+]
+
+["examples/cfd_direct_from_stl/run.py"]
+args = ["report"]
+
+["examples/end_to_end/06_stl_pipeline_heat.py"]
+args = ["--stl", "examples/end_to_end/assets/Dragon 2.5_stl.stl", "--n_col", "8000", "--n_bc", "3000"]
+
+["examples/end_to_end/airfoil_trust/demo_panel.py"]
+needs = "a terminal recording of the airfoil study"
+how = "params.args: [session.cast, panel.mp4]"
+
+["examples/fno_coldplate/report_study.py"]
+args = ["artifacts/external_validation/coldplate_multiseed"]
+before = [
+  { run = ["examples/fno_coldplate/multiseed_study.py", "--smoke"], makes = "artifacts/external_validation/coldplate_multiseed/study.json" },
+]
+
+["examples/hpo_experiments/00_quickstart_end_to_end.py"]
+args = ["--topic", "physics-informed neural networks heat equation", "--k-papers", "3", "--k-repos", "3"]
+
+["examples/hpo_experiments/01_discover.py"]
+args = ["--topic", "physics-informed neural networks heat equation", "--k-papers", "3", "--k-repos", "3"]
+
+["examples/hpo_experiments/02_build_kb.py"]
+args = ["--topic", "physics-informed neural networks heat equation", "--k-papers", "3", "--k-repos", "3"]
+
+["examples/hpo_experiments/05_local_search_over_chunks.py"]
+args = ["--chunks", "newest:runs/researcher/*/*/kb_index/chunks.jsonl", "--query", "boundary conditions loss weights"]
+before = [
+  { run = ["examples/hpo_experiments/02_build_kb.py", "--topic", "physics-informed neural networks heat equation", "--k-papers", "3", "--k-repos", "3"], makes = "runs/researcher" },
+]
+
+["examples/hpo_experiments/06_compare_chunking_settings.py"]
+args = ["--run-dir", "newest:runs/researcher/*/*"]
+before = [
+  { run = ["examples/hpo_experiments/02_build_kb.py", "--topic", "physics-informed neural networks heat equation", "--k-papers", "3", "--k-repos", "3"], makes = "runs/researcher" },
+]
+
+["examples/hpo_experiments/03_extract.py"]
+needs = "a Gemini API key: a language model reads the papers"
+how = "set GEMINI_API_KEY"
+key = "GEMINI_API_KEY"
+args = ["--run-dir", "newest:runs/researcher/*/*"]
+before = [
+  { run = ["examples/hpo_experiments/02_build_kb.py", "--topic", "physics-informed neural networks heat equation", "--k-papers", "3", "--k-repos", "3"], makes = "runs/researcher" },
+]
+
+["examples/hpo_experiments/04_reproduce.py"]
+needs = "a Gemini API key and the paper or repository to reproduce"
+how = "set GEMINI_API_KEY, and params.args as its help says"
+
+["examples/hpo_experiments/07_export_problemdesign_from_extracted.py"]
+needs = "a Gemini API key, for the extraction step before it"
+how = "set GEMINI_API_KEY and run the extraction first"
+key = "GEMINI_API_KEY"
+args = ["--extracted", "newest:runs/researcher/*/*/extracted_problem_solutions.json"]
+
+["examples/problem_designer/01_SimpleUseCase.py"]
+needs = "a Gemini API key: a language model writes the problem"
+how = "set GOOGLE_API_KEY"
+key = "GOOGLE_API_KEY"
+
+["examples/problem_designer/02_Api.py"]
+needs = "a Gemini API key: it serves a language model until it is stopped"
+how = "set GOOGLE_API_KEY"
+
+["examples/molecular/protein_on_gold.py"]
+args = ["examples/molecular/1ubq.pdb", "--ps", "2", "--out", "examples/molecular/protein_on_gold"]
+before = [
+  { fetch = "https://files.rcsb.org/download/1UBQ.pdb", makes = "examples/molecular/1ubq.pdb" },
+]
+
+["examples/real_world_thermal/run_cross_campaign.py"]
+args = ["--train", "data/kit_thermal/Exp1_tot.csv", "--test", "data/kit_thermal/Exp2_tot.csv", "--mapping", "examples/real_world_thermal/kit_b3_r1_mapping.json", "--seeds", "0,1", "--epochs", "100", "--output", "examples/real_world_thermal/out"]
+before = [
+  { run = ["examples/real_world_thermal/download_kit.py"], makes = "data/kit_thermal/checksums.json" },
+]
+
+["examples/reproductions/deflorio2024/run_deflorio.py"]
+args = ["--part", "elm", "--smoke"]
+
+["examples/reproductions/gated_xtfc_dwivedi2025/run_gated.py"]
+args = ["--smoke", "--part", "forward"]
+
+["examples/reproductions/binns_lagergren2020/classical.py"]
+args = ["--data", "data/binns/cell_density_profiles.npy", "--models", "fkpp", "--densities", "10000", "--max-starts", "2", "--out", "examples/reproductions/binns_lagergren2020/results/classical_short.json"]
+before = [
+  { fetch = "https://raw.githubusercontent.com/jlager/BINNs/41d4b8f3/Data/cell_density_profiles.npy", makes = "data/binns/cell_density_profiles.npy" },
+]
+
+["examples/reproductions/binns_lagergren2020/binn.py"]
+args = ["--data", "data/binns/cell_density_profiles.npy", "--iters", "2000", "--densities", "10000", "--out", "examples/reproductions/binns_lagergren2020/results/binn_short.json"]
+before = [
+  { fetch = "https://raw.githubusercontent.com/jlager/BINNs/41d4b8f3/Data/cell_density_profiles.npy", makes = "data/binns/cell_density_profiles.npy" },
+]
+
+["examples/biology/aorta_windkessel.py"]
+args = ["--out", "examples/biology/aorta_windkessel", "--cycles", "1"]
+
+["examples/usd_structural_surrogate/run.py"]
+args = ["asset", "--out", "examples/usd_structural_surrogate/out"]
+
+["examples/weather_forecasting/pretrained_ensemble.py"]
+needs = "the ERA5 data of 2020 and a trained PINNeAPPle weather model"
+how = "params.args: [store, checkpoint]"
+
+["examples/wind_farm_penmanshiel/run_poc.py"]
+args = ["--raw", "data/penmanshiel", "--cache", "data/penmanshiel/cache", "--quick", "--no-twin", "--out", "examples/wind_farm_penmanshiel/outputs"]
+before = [
+  { fetch = "https://zenodo.org/records/16807304/files/Penmanshiel_WT_static.csv?download=1", makes = "data/penmanshiel/Penmanshiel_WT_static.csv" },
+  { fetch = "https://zenodo.org/records/16807304/files/Penmanshiel_WT_dataSignalMapping.xlsx?download=1", makes = "data/penmanshiel/Penmanshiel_WT_dataSignalMapping.xlsx" },
+  { fetch = "https://zenodo.org/records/16807304/files/Penmanshiel_SCADA_2016_WT01-10_3107.zip?download=1", makes = "data/penmanshiel/Penmanshiel_SCADA_2016_WT01-10_3107.zip" },
+  { fetch = "https://zenodo.org/records/16807304/files/Penmanshiel_SCADA_2017_WT01-10_3114.zip?download=1", makes = "data/penmanshiel/Penmanshiel_SCADA_2017_WT01-10_3114.zip" },
+]
+
+# Scripts that need the processor, a choice or an account.
+["examples/benchmark_suite/11_problem_design_pipeline.py"]
+env = { CUDA_VISIBLE_DEVICES = "" }
+note = "It runs on the processor, because in PINNeAPPle 1.2.0 it mixes data on the processor and on the GPU."
+
+["examples/solvers/03_poisson_solvers.py"]
+env = { CUDA_VISIBLE_DEVICES = "" }
+note = "It runs on the processor, because in PINNeAPPle 1.2.0 it mixes data on the processor and on the GPU."
+
+["examples/systems/01_component_library_toolbox.py"]
+env = { CUDA_VISIBLE_DEVICES = "" }
+note = "It runs on the processor, because in PINNeAPPle 1.2.0 it mixes data on the processor and on the GPU."
+
+["examples/arena_pipelines/05_all_problems_gallery.py"]
+args = ["--problem", "burgers_1d"]
+
+["examples/physics_db/00_quickstart_inspect.py"]
+needs = "a NASA Earthdata account: it downloads satellite data"
+how = "install earthaccess and sign in to it"
+
+["examples/physics_db/02_build_upd_earthaccess_sharded.py"]
+needs = "a NASA Earthdata account: it downloads satellite data"
+how = "install earthaccess and sign in to it"
+
+["examples/freecad_openfoam/freecad_openfoam.py"]
+args = ["--quick"]
+
+# Errors of PINNeAPPle 1.2.0 itself.
+["examples/cfd/classical_cases/run_cases.py"]
+defect = "in PINNeAPPle 1.2.0 it stops at once, because one of its options is defined twice."
+
+["examples/trust_every_step/run.py"]
+defect = "in PINNeAPPle 1.2.0 it calls an older form of the trust policy, so every check that needs it fails."
+
+["examples/lpm_five_models/run.py"]
+defect = "in PINNeAPPle 1.2.0 it stops at the fourth of its five models."
+
+["examples/benchmark/01_equal_budget.py"]
+defect = "in PINNeAPPle 1.2.0 its worker processes start the script again and the run breaks off."
+
+["examples/numerical_solvers/11_cad_cfd_pipeline_demo.py"]
+defect = "it uses names PINNeAPPle 1.2.0 no longer has."
+
+["examples/trainer/05_ddp_torchrun.py"]
+torchrun = true
+
+# The next two train a recurrent network through second derivatives, or mix a tensor on the
+# GPU with one on the CPU: PINNeAPPle 1.2.0 runs them on the CPU only.
+["examples/architectures/04_pinns.py"]
+env = { CUDA_VISIBLE_DEVICES = "" }
+
+["examples/architectures/30_rom_pod_dmd.py"]
+env = { CUDA_VISIBLE_DEVICES = "" }
+
+# Scripts that choose something on the data they are scored on. They run as published; the
+# note says which numbers that touches.
+["examples/carbench_surface_pressure/run.py"]
+note = "The script names the best architecture by its error on the test geometries and reports that same error as the result. The number is therefore optimistic. The full leaderboard and the epochs, chosen on a validation split, are not affected."
+
+["examples/carcrashnet_pole_impact/run.py"]
+note = "The script names the best tabular and the best field model by their error on the held-out designs and reports that same error as the result. The number is therefore optimistic. The epochs are chosen on a validation split."
+
+["examples/pump_surrogate_demo/01_pipeline.py"]
+note = "The script goes on with the architecture that has the lowest error on the test cases, and verifies it on those cases. The number is therefore optimistic. The full leaderboard is not affected."
+
+["examples/quickstart/13_variants_benchmark_inverse.py"]
+note = "The script picks the best of three architectures on the same samples whose error it prints as held out. The number is therefore optimistic."
+
+["examples/surrogate_pipeline/06_case_matrix.py"]
+note = "The headline error of a case is the lowest test error among the methods, not the error of the method chosen on validation. The number is therefore optimistic."
+
+["examples/surrogate_pipeline/07_aircraft_and_crash.py"]
+note = "The printed held-out error is the lowest test error among the methods, not the error of the method chosen on validation. The number is therefore optimistic."
+
+["examples/time_series/02_full_pipeline.py"]
+note = "The best validation loss of a fold is the lowest over the epochs on the fold it scores, so it is optimistic; the errors of the last epoch are not affected."
+
+["examples/model_zoo/quickstart.py"]
+note = "The fine-tuned model is accepted or refused by its error on the model's test split, so that split no longer measures the accepted model independently."
+
+["examples/sports/05_verdict.py"]
+note = "The best physical and the best data-driven variant of the ball flight are chosen on the held-out flights their error is reported on. The number is therefore optimistic."
+
+["examples/pinneapple_benchmark/01_pde_comparison.py"]
+note = "The figures show, for each equation, the architecture closest to the reference solution; the table lists all of them and is not affected."
+
+["examples/benchmark_suite/12_physics_benchmark_suite.py"]
+args = ["--fast"]
+note = "The best model per problem is named by the reference error that is printed with it. The number is therefore optimistic. The full table is not affected."
+
+["examples/benchmark_suite/13_transfer_meta_benchmark.py"]
+note = "The best transfer strategy per target is named by the reference error that is printed with it. The number is therefore optimistic. The full table is not affected."

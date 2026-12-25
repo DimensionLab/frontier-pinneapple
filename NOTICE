@@ -1,0 +1,11 @@
+frontier-pinneapple
+Copyright DimensionLab s.r.o.
+
+This extension runs PINNeAPPle (https://github.com/PINNeAPPle-Labs/PINNeAPPle),
+Copyright PINNeAPPle Labs and contributors, licensed under the Apache License 2.0.
+PINNeAPPle is a dependency; none of its source is included here. The example catalogue in
+framework.toml (titles, summaries and recorded reference values) is derived from the
+experiment.json files and the script docstrings of the PINNeAPPle repository at the tag
+named in framework.toml. The rule that reads "name: value" lines from a script's console
+output follows PINNeAPPle's example catalogue (pinneapple_lab.experiments.examples) so that
+the names agree with the ones recorded in that repository.

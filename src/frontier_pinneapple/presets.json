@@ -1,0 +1,1984 @@
+{
+ "aircraft_wing_aerodynamics": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'aircraft_wing_aerodynamics' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', ",
+  "bounds": {
+   "x": [
+    -5.0,
+    15.0
+   ],
+   "y": [
+    -5.0,
+    5.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'incompressible_navier_stokes_2d'",
+  "fields": [
+   "u",
+   "v",
+   "p"
+  ],
+  "pde": "incompressible_navier_stokes_2d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'openfoam' returned nothing for problem 'aircraft_wing_aerodynamics'"
+ },
+ "aircraft_wing_structural": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'aircraft_wing_structural' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'e",
+  "bounds": {
+   "x": [
+    0.0,
+    5.0
+   ],
+   "y": [
+    -0.05,
+    0.05
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'linear_elasticity_plane_stress'",
+  "fields": [
+   "ux",
+   "uy"
+  ],
+  "pde": "linear_elasticity_plane_stress",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'aircraft_wing_structural'"
+ },
+ "axial_compressor_cascade_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'axial_compressor_cascade_2d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode',",
+  "bounds": {
+   "x": [
+    0.0,
+    0.25
+   ],
+   "y": [
+    0.0,
+    0.08000000000000002
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'compressible_euler_2d'",
+  "fields": [
+   "rho",
+   "u",
+   "v",
+   "p",
+   "T"
+  ],
+  "pde": "compressible_euler_2d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'turbodesigner' returned nothing for problem 'axial_compressor_cascade_2d'"
+ },
+ "axial_compressor_meanline": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'axial_compressor_meanline' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', '",
+  "bounds": {
+   "s": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "s"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'compressor_meanline_1d'",
+  "fields": [
+   "T_t",
+   "p_t",
+   "rho",
+   "u",
+   "c_theta"
+  ],
+  "pde": "compressor_meanline_1d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'turbodesigner' returned nothing for problem 'axial_compressor_meanline'"
+ },
+ "axial_compressor_stage_3d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'axial_compressor_stage_3d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', '",
+  "bounds": {
+   "r": [
+    0.1,
+    0.2
+   ],
+   "theta": [
+    0.0,
+    6.283185307179586
+   ],
+   "z": [
+    0.0,
+    0.15
+   ]
+  },
+  "coords": [
+   "r",
+   "theta",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'compressible_euler_rotating_3d'",
+  "fields": [
+   "rho",
+   "u_r",
+   "u_theta",
+   "u_z",
+   "p",
+   "T"
+  ],
+  "pde": "compressible_euler_rotating_3d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'turbodesigner' returned nothing for problem 'axial_compressor_stage_3d'"
+ },
+ "axisymmetric_linear_elasticity_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'axisymmetric_linear_elasticity_2d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_",
+  "bounds": {
+   "r": [
+    10.0,
+    50.0
+   ],
+   "z": [
+    0.0,
+    100.0
+   ]
+  },
+  "coords": [
+   "r",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'axisymmetric_linear_elasticity'",
+  "fields": [
+   "u_r",
+   "u_z"
+  ],
+  "pde": "axisymmetric_linear_elasticity",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'axisymmetric_linear_elasticity_2d'"
+ },
+ "bekker_wong_surrogate_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'bekker_wong_surrogate_2d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'e",
+  "bounds": {
+   "sinkage": [
+    0.002,
+    0.058
+   ],
+   "slip": [
+    0.0,
+    0.75
+   ]
+  },
+  "coords": [
+   "slip",
+   "sinkage"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'bekker_wong_terramechanics'",
+  "fields": [
+   "Fx",
+   "Fz",
+   "My"
+  ],
+  "pde": "bekker_wong_terramechanics",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'bekker_wong_surrogate_2d' names no reference solver"
+ },
+ "black_scholes_1d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'black_scholes_1d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_e",
+  "bounds": {
+   "S": [
+    0.0,
+    300.0
+   ],
+   "tau": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "S",
+   "tau"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'black_scholes_1d'",
+  "fields": [
+   "V"
+  ],
+  "pde": "black_scholes_1d",
+  "pinn": "ok",
+  "reference": "ok"
+ },
+ "burgers_1d": {
+  "analytic": "ok",
+  "bounds": {
+   "t": [
+    0.0,
+    1.0
+   ],
+   "x": [
+    -1.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'burgers'",
+  "fields": [
+   "u"
+  ],
+  "pde": "burgers",
+  "pinn": "ok",
+  "reference": "ok"
+ },
+ "car_brake_thermal": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'car_brake_thermal' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_",
+  "bounds": {
+   "r": [
+    0.0,
+    0.16
+   ],
+   "t": [
+    0.0,
+    5.0
+   ],
+   "z": [
+    0.0,
+    0.025
+   ]
+  },
+  "coords": [
+   "r",
+   "z",
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'heat_equation_transient'",
+  "fields": [
+   "T"
+  ],
+  "pde": "heat_equation_transient",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'openfoam' returned nothing for problem 'car_brake_thermal'"
+ },
+ "car_external_aero": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'car_external_aero' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_",
+  "bounds": {
+   "x": [
+    -9.0,
+    22.5
+   ],
+   "y": [
+    0.0,
+    7.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'incompressible_navier_stokes_2d'",
+  "fields": [
+   "u",
+   "v",
+   "p"
+  ],
+  "pde": "incompressible_navier_stokes_2d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'openfoam' returned nothing for problem 'car_external_aero'"
+ },
+ "car_suspension_fatigue": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'car_suspension_fatigue' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_",
+  "bounds": {
+   "x": [
+    0.0,
+    0.35
+   ],
+   "y": [
+    -0.02,
+    0.02
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'linear_elasticity_plane_stress'",
+  "fields": [
+   "ux",
+   "uy"
+  ],
+  "pde": "linear_elasticity_plane_stress",
+  "pinn": "TagConditionsUnresolved: solve_pde(): ProblemSpec 'car_suspension_fatigue' has 3 selector_type='tag' condition(s) not covered by explicit input:",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'car_suspension_fatigue'"
+ },
+ "channel_flow_3d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'channel_flow_3d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_ef",
+  "bounds": {
+   "x": [
+    0.0,
+    2.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ],
+   "z": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'navier_stokes_incompressible'",
+  "fields": [
+   "u",
+   "v",
+   "w",
+   "p"
+  ],
+  "pde": "navier_stokes_incompressible",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fdm' returned a grid over ('x', 'y'), but the problem has coordinates ('x', 'y', 'z'); a partial grid would be compared at the wrong points"
+ },
+ "climate_atmosphere_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'climate_atmosphere_2d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_s",
+  "bounds": {
+   "t": [
+    0.0,
+    86400.0
+   ],
+   "x": [
+    0.0,
+    360.0
+   ],
+   "y": [
+    -90.0,
+    90.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'shallow_water_2d'",
+  "fields": [
+   "h",
+   "u",
+   "v"
+  ],
+  "pde": "shallow_water_2d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'spectral' returned nothing for problem 'climate_atmosphere_2d'"
+ },
+ "climate_ocean_gyre": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'climate_ocean_gyre' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin",
+  "bounds": {
+   "x": [
+    0.0,
+    1000000.0
+   ],
+   "y": [
+    0.0,
+    500000.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'stommel_gyre_2d'",
+  "fields": [
+   "psi"
+  ],
+  "pde": "stommel_gyre_2d",
+  "pinn": "ok",
+  "reference": "ok"
+ },
+ "cpu_heatsink_thermal": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'cpu_heatsink_thermal' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_sk",
+  "bounds": {
+   "x": [
+    0.0,
+    0.08
+   ],
+   "y": [
+    0.0,
+    0.08
+   ],
+   "z": [
+    0.0,
+    0.05
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'heat_equation_steady'",
+  "fields": [
+   "T"
+  ],
+  "pde": "heat_equation_steady",
+  "pinn": "TagConditionsUnresolved: solve_pde(): ProblemSpec 'cpu_heatsink_thermal' has 3 selector_type='tag' condition(s) not covered by explicit input:",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'cpu_heatsink_thermal'"
+ },
+ "cr3bp_planar_synodic": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'cr3bp_planar_synodic' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_sk",
+  "bounds": {
+   "t": [
+    0.0,
+    25.132741228718345
+   ]
+  },
+  "coords": [
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'cr3bp_planar_synodic'",
+  "fields": [
+   "x",
+   "y",
+   "vx",
+   "vy"
+  ],
+  "pde": "cr3bp_planar_synodic",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'cr3bp_planar_synodic' names no reference solver"
+ },
+ "crystal_phonon": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'crystal_phonon' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_eff",
+  "bounds": {
+   "t": [
+    0.0,
+    1e-11
+   ],
+   "x": [
+    0.0,
+    1e-06
+   ]
+  },
+  "coords": [
+   "x",
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'phonon_bte_1d_gray'",
+  "fields": [
+   "T"
+  ],
+  "pde": "phonon_bte_1d_gray",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fdm' returned a grid over ('x', 'y'), but the problem has coordinates ('x', 't'); a partial grid would be compared at the wrong points"
+ },
+ "darcy_pressure_only_3d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'darcy_pressure_only_3d_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mod",
+  "bounds": {
+   "x": [
+    -0.5,
+    0.5
+   ],
+   "y": [
+    -0.5,
+    0.5
+   ],
+   "z": [
+    -0.5,
+    0.5
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'darcy'",
+  "fields": [
+   "p"
+  ],
+  "pde": "darcy",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'darcy_pressure_only_3d_default' names no reference solver"
+ },
+ "datacenter_airflow_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'datacenter_airflow_2d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_s",
+  "bounds": {
+   "x": [
+    0.0,
+    22.0
+   ],
+   "y": [
+    0.0,
+    2.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'incompressible_navier_stokes_energy_2d'",
+  "fields": [
+   "u",
+   "v",
+   "p",
+   "T"
+  ],
+  "pde": "incompressible_navier_stokes_energy_2d",
+  "pinn": "TagConditionsUnresolved: solve_pde(): ProblemSpec 'datacenter_airflow_2d' has 4 selector_type='tag' condition(s) not covered by explicit input:",
+  "reference": "MethodNotAvailable: reference solver 'openfoam' returned nothing for problem 'datacenter_airflow_2d'"
+ },
+ "datacenter_cfd_3d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'datacenter_cfd_3d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_",
+  "bounds": {
+   "x": [
+    0.0,
+    20.0
+   ],
+   "y": [
+    0.0,
+    3.0
+   ],
+   "z": [
+    0.0,
+    10.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'incompressible_navier_stokes_energy_3d'",
+  "fields": [
+   "u",
+   "v",
+   "w",
+   "p",
+   "T"
+  ],
+  "pde": "incompressible_navier_stokes_energy_3d",
+  "pinn": "TagConditionsUnresolved: solve_pde(): ProblemSpec 'datacenter_cfd_3d' has 4 selector_type='tag' condition(s) not covered by explicit input:",
+  "reference": "MethodNotAvailable: reference solver 'openfoam' returned nothing for problem 'datacenter_cfd_3d'"
+ },
+ "datacenter_server_thermal": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'datacenter_server_thermal' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', '",
+  "bounds": {
+   "x": [
+    0.0,
+    0.6
+   ],
+   "y": [
+    0.0,
+    0.45
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'heat_equation_steady'",
+  "fields": [
+   "T"
+  ],
+  "pde": "heat_equation_steady",
+  "pinn": "TagConditionsUnresolved: solve_pde(): ProblemSpec 'datacenter_server_thermal' has 5 selector_type='tag' condition(s) not covered by explicit input:",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'datacenter_server_thermal'"
+ },
+ "drug_diffusion_tissue": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'drug_diffusion_tissue' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'e",
+  "bounds": {
+   "t": [
+    0.0,
+    3600.0
+   ],
+   "x": [
+    0.0,
+    0.01
+   ],
+   "y": [
+    0.0,
+    0.005
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'reaction_diffusion_2d'",
+  "fields": [
+   "C"
+  ],
+  "pde": "reaction_diffusion_2d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fdm' returned nothing for problem 'drug_diffusion_tissue'"
+ },
+ "em_cylinder_scattering": {
+  "analytic": "ok",
+  "bounds": {
+   "x": [
+    -1.0,
+    1.0
+   ],
+   "y": [
+    -1.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'maxwell_tm_frequency'",
+  "fields": [
+   "Er",
+   "Ei"
+  ],
+  "pde": "maxwell_tm_frequency",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'em_cylinder_scattering' names no reference solver"
+ },
+ "em_skin_effect": {
+  "analytic": "ok",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'eddy_current_az'",
+  "fields": [
+   "Ar",
+   "Ai"
+  ],
+  "pde": "eddy_current_az",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'em_skin_effect' names no reference solver"
+ },
+ "em_tm_cavity": {
+  "analytic": "ok",
+  "bounds": {
+   "t": [
+    0.0,
+    0.7071067811865476
+   ],
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'maxwell_tm'",
+  "fields": [
+   "Ez",
+   "Hx",
+   "Hy"
+  ],
+  "pde": "maxwell_tm",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'em_tm_cavity' names no reference solver"
+ },
+ "em_tm_cavity_integral": {
+  "analytic": "ok",
+  "bounds": {
+   "t": [
+    0.0,
+    0.7071067811865476
+   ],
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'maxwell_tm_integral'",
+  "fields": [
+   "Ez",
+   "Hx",
+   "Hy"
+  ],
+  "pde": "maxwell_tm_integral",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'em_tm_cavity_integral' names no reference solver"
+ },
+ "em_two_dielectric_capacitor": {
+  "analytic": "ok",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'electrostatics_integral'",
+  "fields": [
+   "phi"
+  ],
+  "pde": "electrostatics_integral",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'em_two_dielectric_capacitor' names no reference solver"
+ },
+ "em_two_dielectric_capacitor_differential": {
+  "analytic": "ok",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'electrostatics'",
+  "fields": [
+   "phi"
+  ],
+  "pde": "electrostatics",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'em_two_dielectric_capacitor_differential' names no reference solver"
+ },
+ "em_wire_az": {
+  "analytic": "ok",
+  "bounds": {
+   "x": [
+    -1.0,
+    1.0
+   ],
+   "y": [
+    -1.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'magnetostatics_az'",
+  "fields": [
+   "Az"
+  ],
+  "pde": "magnetostatics_az",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'em_wire_az' names no reference solver"
+ },
+ "fan_cooler_cfd": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'fan_cooler_cfd' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em_cylin",
+  "bounds": {
+   "x": [
+    -0.05,
+    0.05
+   ],
+   "y": [
+    -0.05,
+    0.05
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'incompressible_navier_stokes_rotating_frame'",
+  "fields": [
+   "u",
+   "v",
+   "p"
+  ],
+  "pde": "incompressible_navier_stokes_rotating_frame",
+  "pinn": "TagConditionsUnresolved: solve_pde(): ProblemSpec 'fan_cooler_cfd' has 4 selector_type='tag' condition(s) not covered by explicit input:",
+  "reference": "MethodNotAvailable: reference solver 'openfoam' returned nothing for problem 'fan_cooler_cfd'"
+ },
+ "furnace_combustion_zone": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'furnace_combustion_zone' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', ",
+  "bounds": {
+   "x": [
+    0.0,
+    6.0
+   ],
+   "y": [
+    0.0,
+    2.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'navier_stokes_energy_2d'",
+  "fields": [
+   "u",
+   "v",
+   "p",
+   "T"
+  ],
+  "pde": "navier_stokes_energy_2d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'openfoam' returned nothing for problem 'furnace_combustion_zone'"
+ },
+ "helmholtz_acoustics_3d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'helmholtz_acoustics_3d_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_",
+  "bounds": {
+   "x": [
+    -0.5,
+    0.5
+   ],
+   "y": [
+    -0.5,
+    0.5
+   ],
+   "z": [
+    -0.5,
+    0.5
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'helmholtz'",
+  "fields": [
+   "u"
+  ],
+  "pde": "helmholtz",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'helmholtz_acoustics_3d_default' names no reference solver"
+ },
+ "heston_pde_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'heston_pde_2d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em_cylind",
+  "bounds": {
+   "S": [
+    0.0,
+    300.0
+   ],
+   "tau": [
+    0.0,
+    1.0
+   ],
+   "v": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "S",
+   "v",
+   "tau"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'heston_pde_2d'",
+  "fields": [
+   "V"
+  ],
+  "pde": "heston_pde_2d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fdm' returned a grid over ('S', 'v'), but the problem has coordinates ('S', 'v', 'tau'); a partial grid would be compared at the wrong points"
+ },
+ "industrial_furnace_thermal": {
+  "analytic": "ValueError: problem 'industrial_furnace_thermal' is not consistent:",
+  "bounds": {
+   "x": [
+    0.0,
+    3.0
+   ],
+   "y": [
+    0.0,
+    2.0
+   ],
+   "z": [
+    0.0,
+    0.3
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z"
+  ],
+  "fem": "ValueError: problem 'industrial_furnace_thermal' is not consistent:",
+  "fields": [
+   "T"
+  ],
+  "pde": "heat_equation_steady",
+  "pinn": "ValueError: problem 'industrial_furnace_thermal' is not consistent:",
+  "reference": "ValueError: problem 'industrial_furnace_thermal' is not consistent:"
+ },
+ "integral_fredholm_separable_exp": {
+  "analytic": "ok",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'fredholm2'",
+  "fields": [
+   "u"
+  ],
+  "pde": "fredholm2",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'integral_fredholm_separable_exp' names no reference solver"
+ },
+ "integral_fredholm_unit_exp": {
+  "analytic": "ok",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'fredholm2'",
+  "fields": [
+   "u"
+  ],
+  "pde": "fredholm2",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'integral_fredholm_unit_exp' names no reference solver"
+ },
+ "integral_log_kernel_linear": {
+  "analytic": "ok",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'fredholm2'",
+  "fields": [
+   "u"
+  ],
+  "pde": "fredholm2",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'integral_log_kernel_linear' names no reference solver"
+ },
+ "integral_volterra_unit_exp": {
+  "analytic": "ok",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'volterra2'",
+  "fields": [
+   "u"
+  ],
+  "pde": "volterra2",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'integral_volterra_unit_exp' names no reference solver"
+ },
+ "kepler_two_body_orbit": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'kepler_two_body_orbit' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'e",
+  "bounds": {
+   "t": [
+    0.0,
+    7121.081577578024
+   ]
+  },
+  "coords": [
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'kepler_two_body_orbit'",
+  "fields": [
+   "x",
+   "y",
+   "vx",
+   "vy"
+  ],
+  "pde": "kepler_two_body_orbit",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'scipy' returned nothing for problem 'kepler_two_body_orbit'"
+ },
+ "lane_emden_polytrope": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'lane_emden_polytrope' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em",
+  "bounds": {
+   "t": [
+    0.001,
+    3.0
+   ]
+  },
+  "coords": [
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'lane_emden_polytrope'",
+  "fields": [
+   "theta",
+   "phi"
+  ],
+  "pde": "lane_emden_polytrope",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'lane_emden_polytrope' names no reference solver"
+ },
+ "laplace_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'laplace_2d_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em_c",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: conditions ['u_boundary'] use tag selectors, which need a real mesh; select the faces with on='x_min', ('x', 'max'), or a function of the points",
+  "fields": [
+   "u"
+  ],
+  "pde": "laplace",
+  "pinn": "ok",
+  "reference": "ok"
+ },
+ "lid_driven_cavity_3d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'lid_driven_cavity_3d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ],
+   "z": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'navier_stokes_incompressible'",
+  "fields": [
+   "u",
+   "v",
+   "w",
+   "p"
+  ],
+  "pde": "navier_stokes_incompressible",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fdm' returned a grid over ('x', 'y'), but the problem has coordinates ('x', 'y', 'z'); a partial grid would be compared at the wrong points"
+ },
+ "linear_elasticity_3d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'linear_elasticity_3d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ],
+   "z": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'linear_elasticity'",
+  "fields": [
+   "ux",
+   "uy",
+   "uz"
+  ],
+  "pde": "linear_elasticity",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'linear_elasticity_3d'"
+ },
+ "linear_elasticity_3d_industry": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'linear_elasticity_3d_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_sl",
+  "bounds": {
+   "x": [
+    -0.5,
+    0.5
+   ],
+   "y": [
+    -0.5,
+    0.5
+   ],
+   "z": [
+    -0.5,
+    0.5
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'linear_elasticity'",
+  "fields": [
+   "ux",
+   "uy",
+   "uz"
+  ],
+  "pde": "linear_elasticity",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'linear_elasticity_3d_default' names no reference solver"
+ },
+ "material_fracture_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'material_fracture_2d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'phase_field_fracture_2d'",
+  "fields": [
+   "ux",
+   "uy",
+   "phi"
+  ],
+  "pde": "phase_field_fracture_2d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'material_fracture_2d'"
+ },
+ "nfw_dark_matter_potential": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'nfw_dark_matter_potential' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab'",
+  "bounds": {
+   "x": [
+    -10.0,
+    10.0
+   ],
+   "y": [
+    -10.0,
+    10.0
+   ],
+   "z": [
+    -10.0,
+    10.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z"
+  ],
+  "fem": "ok",
+  "fields": [
+   "Phi"
+  ],
+  "pde": "poisson",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'nfw_dark_matter_potential' names no reference solver"
+ },
+ "ns_incompressible_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'ns_incompressible_2d_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_sl",
+  "bounds": {
+   "t": [
+    0.0,
+    1.0
+   ],
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'navier_stokes_incompressible'",
+  "fields": [
+   "u",
+   "v",
+   "p"
+  ],
+  "pde": "navier_stokes_incompressible",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fdm' returned a grid over ('x', 'y'), but the problem has coordinates ('x', 'y', 't'); a partial grid would be compared at the wrong points"
+ },
+ "opinion_dynamics_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'opinion_dynamics_2d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em_",
+  "bounds": {
+   "t": [
+    0.0,
+    10.0
+   ],
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'opinion_dynamics_2d'",
+  "fields": [
+   "u"
+  ],
+  "pde": "opinion_dynamics_2d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fdm' returned a grid over ('x', 'y'), but the problem has coordinates ('x', 'y', 't'); a partial grid would be compared at the wrong points"
+ },
+ "pcb_thermal": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'pcb_thermal' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em_cylinder",
+  "bounds": {
+   "x": [
+    0.0,
+    0.2
+   ],
+   "y": [
+    0.0,
+    0.15
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'heat_equation_steady_anisotropic'",
+  "fields": [
+   "T"
+  ],
+  "pde": "heat_equation_steady_anisotropic",
+  "pinn": "TagConditionsUnresolved: solve_pde(): ProblemSpec 'pcb_thermal' has 3 selector_type='tag' condition(s) not covered by explicit input:",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'pcb_thermal'"
+ },
+ "pipe_flow_3d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'pipe_flow_3d' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em_cylinde",
+  "bounds": {
+   "x": [
+    0.0,
+    2.0
+   ],
+   "y": [
+    -0.5,
+    0.5
+   ],
+   "z": [
+    -0.5,
+    0.5
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'navier_stokes_incompressible'",
+  "fields": [
+   "u",
+   "v",
+   "w",
+   "p"
+  ],
+  "pde": "navier_stokes_incompressible",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fdm' returned a grid over ('x', 'y'), but the problem has coordinates ('x', 'y', 'z'); a partial grid would be compared at the wrong points"
+ },
+ "pk_two_compartment": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'pk_two_compartment' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em_c",
+  "bounds": {
+   "t": [
+    0.0,
+    24.0
+   ]
+  },
+  "coords": [
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'pk_two_compartment_ode'",
+  "fields": [
+   "C1",
+   "C2"
+  ],
+  "pde": "pk_two_compartment_ode",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'scipy' returned nothing for problem 'pk_two_compartment'"
+ },
+ "plane_strain_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'plane_strain_2d_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', ",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'linear_elasticity_plane_strain'",
+  "fields": [
+   "ux",
+   "uy"
+  ],
+  "pde": "linear_elasticity_plane_strain",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'plane_strain_2d_default'"
+ },
+ "plane_stress_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'plane_stress_2d_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', ",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'linear_elasticity_plane_stress'",
+  "fields": [
+   "ux",
+   "uy"
+  ],
+  "pde": "linear_elasticity_plane_stress",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'plane_stress_2d_default'"
+ },
+ "poisson_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'poisson_2d_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em_c",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: conditions ['u_boundary'] use tag selectors, which need a real mesh; select the faces with on='x_min', ('x', 'max'), or a function of the points",
+  "fields": [
+   "u"
+  ],
+  "pde": "poisson",
+  "pinn": "ok",
+  "reference": "ok"
+ },
+ "reaction_diffusion_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'reaction_diffusion_2d_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_s",
+  "bounds": {
+   "t": [
+    0.0,
+    1.0
+   ],
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'reaction_diffusion_2d'",
+  "fields": [
+   "c"
+  ],
+  "pde": "reaction_diffusion_2d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'reaction_diffusion_2d_default' names no reference solver"
+ },
+ "refractory_lining": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'refractory_lining' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em_cy",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ],
+   "z": [
+    0.0,
+    0.5
+   ]
+  },
+  "coords": [
+   "x",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'heat_equation_steady_multilayer'",
+  "fields": [
+   "T"
+  ],
+  "pde": "heat_equation_steady_multilayer",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'refractory_lining'"
+ },
+ "rocket_nozzle_cfd": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'rocket_nozzle_cfd' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em_cy",
+  "bounds": {
+   "r": [
+    0.0,
+    0.22000000000000003
+   ],
+   "z": [
+    0.0,
+    0.5
+   ]
+  },
+  "coords": [
+   "r",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'compressible_euler_axisymmetric'",
+  "fields": [
+   "rho",
+   "u",
+   "v",
+   "p",
+   "T"
+  ],
+  "pde": "compressible_euler_axisymmetric",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'openfoam' returned nothing for problem 'rocket_nozzle_cfd'"
+ },
+ "rocket_structural": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'rocket_structural' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em_cy",
+  "bounds": {
+   "x": [
+    -0.22,
+    0.22
+   ],
+   "y": [
+    -0.22,
+    0.22
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'thermoelasticity_2d'",
+  "fields": [
+   "ux",
+   "uy",
+   "T"
+  ],
+  "pde": "thermoelasticity_2d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'rocket_structural'"
+ },
+ "rotary_coupling_torsion": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'rotary_coupling_torsion_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect",
+  "bounds": {
+   "x": [
+    -0.08,
+    0.08
+   ],
+   "y": [
+    -0.08,
+    0.08
+   ],
+   "z": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'linear_elasticity'",
+  "fields": [
+   "ux",
+   "uy",
+   "uz"
+  ],
+  "pde": "linear_elasticity",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'rotary_coupling_torsion_default'"
+ },
+ "satellite_j2_perturbation": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'satellite_j2_perturbation' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab'",
+  "bounds": {
+   "t": [
+    0.0,
+    5828.516637686015
+   ]
+  },
+  "coords": [
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'satellite_j2_perturbation'",
+  "fields": [
+   "x",
+   "y",
+   "z",
+   "vx",
+   "vy",
+   "vz"
+  ],
+  "pde": "satellite_j2_perturbation",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'satellite_j2_perturbation' names no reference solver"
+ },
+ "schwarzschild_light_bending_weak_field": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'schwarzschild_light_bending_weak_field' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin",
+  "bounds": {
+   "t": [
+    -1.5692255304681018,
+    1.5692255304681018
+   ]
+  },
+  "coords": [
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'schwarzschild_light_bending_weak_field'",
+  "fields": [
+   "u",
+   "up"
+  ],
+  "pde": "schwarzschild_light_bending_weak_field",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'schwarzschild_light_bending_weak_field' names no reference solver"
+ },
+ "shakura_sunyaev_accretion_disk": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'shakura_sunyaev_accretion_disk' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_",
+  "bounds": {
+   "t": [
+    1.0,
+    10000.0
+   ]
+  },
+  "coords": [
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'shakura_sunyaev_disk_1d'",
+  "fields": [
+   "F"
+  ],
+  "pde": "shakura_sunyaev_disk_1d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'shakura_sunyaev_accretion_disk' names no reference solver"
+ },
+ "sir_epidemic": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'sir_epidemic' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em_cylinde",
+  "bounds": {
+   "t": [
+    0.0,
+    200.0
+   ]
+  },
+  "coords": [
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'sir_ode'",
+  "fields": [
+   "S",
+   "I",
+   "R"
+  ],
+  "pde": "sir_ode",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'scipy' returned nothing for problem 'sir_epidemic'"
+ },
+ "sod_shock_tube_astro": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'sod_shock_tube_astro' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em",
+  "bounds": {
+   "t": [
+    0.0,
+    0.2
+   ],
+   "x": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'euler_compressible_1d'",
+  "fields": [
+   "rho",
+   "rho_u",
+   "E"
+  ],
+  "pde": "euler_compressible_1d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'sod_shock_tube_astro' names no reference solver"
+ },
+ "space_debris_cw_relative_motion": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'space_debris_cw_relative_motion' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect",
+  "bounds": {
+   "t": [
+    0.0,
+    5711.9866428905325
+   ]
+  },
+  "coords": [
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'space_debris_cw_relative_motion'",
+  "fields": [
+   "x",
+   "y",
+   "z",
+   "vx",
+   "vy",
+   "vz"
+  ],
+  "pde": "space_debris_cw_relative_motion",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'space_debris_cw_relative_motion' names no reference solver"
+ },
+ "spacecraft_attitude_euler_rotation": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'spacecraft_attitude_euler_rotation' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_eff",
+  "bounds": {
+   "t": [
+    0.0,
+    100.53096491487338
+   ]
+  },
+  "coords": [
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'spacecraft_attitude_euler_rotation'",
+  "fields": [
+   "w1",
+   "w2",
+   "w3"
+  ],
+  "pde": "spacecraft_attitude_euler_rotation",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'spacecraft_attitude_euler_rotation' names no reference solver"
+ },
+ "steady_heat_conduction_3d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'steady_heat_conduction_3d_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effe",
+  "bounds": {
+   "x": [
+    -0.5,
+    0.5
+   ],
+   "y": [
+    -0.5,
+    0.5
+   ],
+   "z": [
+    -0.5,
+    0.5
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: conditions ['T_boundary', 'T_inlet_hot'] use tag selectors, which need a real mesh; select the faces with on='x_min', ('x', 'max'), or a function of the points",
+  "fields": [
+   "T"
+  ],
+  "pde": "poisson",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'steady_heat_conduction_3d_default' names no reference solver"
+ },
+ "thermoelasticity_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'thermoelasticity_2d_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_sla",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'thermoelasticity_2d'",
+  "fields": [
+   "ux",
+   "uy",
+   "T"
+  ],
+  "pde": "thermoelasticity_2d",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'thermoelasticity_2d_default'"
+ },
+ "thick_walled_cylinder_lame": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'thick_walled_cylinder_lame' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab",
+  "bounds": {
+   "r": [
+    20.0,
+    60.0
+   ],
+   "z": [
+    0.0,
+    100.0
+   ]
+  },
+  "coords": [
+   "r",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'axisymmetric_linear_elasticity'",
+  "fields": [
+   "u_r",
+   "u_z"
+  ],
+  "pde": "axisymmetric_linear_elasticity",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'analytical' returned nothing for problem 'thick_walled_cylinder_lame'"
+ },
+ "threaded_coupling_tc50_box": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'threaded_coupling_tc50_box' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab",
+  "bounds": {
+   "r": [
+    50.0,
+    84.15
+   ],
+   "z": [
+    0.0,
+    140.0
+   ]
+  },
+  "coords": [
+   "r",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'axisymmetric_linear_elasticity'",
+  "fields": [
+   "u_r",
+   "u_z"
+  ],
+  "pde": "axisymmetric_linear_elasticity",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'threaded_coupling_tc50_box'"
+ },
+ "threaded_coupling_tc50_pin": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'threaded_coupling_tc50_pin' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab",
+  "bounds": {
+   "r": [
+    48.0,
+    62.0
+   ],
+   "z": [
+    0.0,
+    140.0
+   ]
+  },
+  "coords": [
+   "r",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'axisymmetric_linear_elasticity'",
+  "fields": [
+   "u_r",
+   "u_z"
+  ],
+  "pde": "axisymmetric_linear_elasticity",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'threaded_coupling_tc50_pin'"
+ },
+ "threaded_coupling_tc50_rotating": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'threaded_coupling_tc50_rotating_box' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_ef",
+  "bounds": {
+   "r": [
+    50.0,
+    84.15
+   ],
+   "z": [
+    0.0,
+    140.0
+   ]
+  },
+  "coords": [
+   "r",
+   "z"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'axisymmetric_linear_elasticity_torsion'",
+  "fields": [
+   "u_r",
+   "u_z",
+   "u_\u03b8"
+  ],
+  "pde": "axisymmetric_linear_elasticity_torsion",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'threaded_coupling_tc50_rotating_box'"
+ },
+ "transient_heat_3d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'transient_heat_3d_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab'",
+  "bounds": {
+   "t": [
+    0.0,
+    1.0
+   ],
+   "x": [
+    -0.5,
+    0.5
+   ],
+   "y": [
+    -0.5,
+    0.5
+   ],
+   "z": [
+    -0.5,
+    0.5
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z",
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'heat_equation'",
+  "fields": [
+   "T"
+  ],
+  "pde": "heat_equation",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'transient_heat_3d_default' names no reference solver"
+ },
+ "von_mises_2d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'von_mises_2d_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab', 'em",
+  "bounds": {
+   "x": [
+    0.0,
+    1.0
+   ],
+   "y": [
+    0.0,
+    1.0
+   ]
+  },
+  "coords": [
+   "x",
+   "y"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'linear_elasticity_plane_stress'",
+  "fields": [
+   "ux",
+   "uy",
+   "vm"
+  ],
+  "pde": "linear_elasticity_plane_stress",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: reference solver 'fenics' returned nothing for problem 'von_mises_2d_default'"
+ },
+ "wave_ultrasound_3d": {
+  "analytic": "MethodNotAvailable: no closed-form solution is registered for problem 'wave_ultrasound_3d_default' (known: ['burgers_sine_cole_hopf', 'em_two_dielectric_capacitor', 'em_wire_az', 'em_tm_cavity_mode', 'em_skin_effect_slab",
+  "bounds": {
+   "t": [
+    0.0,
+    1.0
+   ],
+   "x": [
+    -0.5,
+    0.5
+   ],
+   "y": [
+    -0.5,
+    0.5
+   ],
+   "z": [
+    -0.5,
+    0.5
+   ]
+  },
+  "coords": [
+   "x",
+   "y",
+   "z",
+   "t"
+  ],
+  "fem": "MethodNotAvailable: method 'fem' handles steady poisson/laplace problems, not 'wave_equation'",
+  "fields": [
+   "u"
+  ],
+  "pde": "wave_equation",
+  "pinn": "ok",
+  "reference": "MethodNotAvailable: problem 'wave_ultrasound_3d_default' names no reference solver"
+ }
+}
